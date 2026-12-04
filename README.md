@@ -1,6 +1,6 @@
-# Tyumex Terminal
+# Tyumex Standard Dual
 
-Windows desktop trading terminal for multi-chart market analysis. One workspace holds several independent chart panes, each on its own data source: Binance Spot, Binance USD-M Futures, Bybit, an exchange data API for CME and MOEX instruments, and local MetaTrader 4 and MetaTrader 5 terminals. Orders go to MetaTrader or Bybit directly from the chart.
+Standard Dual brings trading and analytics into one Windows application. Switch between the two workspaces and enable Telegram alerts when price crosses a level or touches a Tyumex zone. Desktop sound can be set independently.
 
 [![Live demo](https://img.shields.io/badge/Live_demo-open_in_browser-2EACBC?style=for-the-badge)](https://demo.tyumextrading.pro/)
 [![Website](https://img.shields.io/badge/Website-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
@@ -32,9 +32,9 @@ Explore the terminal in your browser without downloading or creating an account.
 
 | | |
 |---|---|
-| Version | **1.0.225** |
-| Package | `TyumexTerminalNextSetup-1.0.225.exe` |
-| SHA-256 | `A7A0CA807023D5574B99475ED0C48413C7E4D7967C818FEE53C96C894E2BEB16` |
+| Version | **1.0.255** |
+| Package | `TyumexStandardDualSetup-1.0.255.exe` |
+| SHA-256 | `2DF953817ED7E68F165C3A503A792FFAF91E7614135E5D700B01242C2E6FDFB4` |
 | Platform | Windows 10 / 11, 64-bit |
 
 **[Download the latest release](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)**
@@ -42,7 +42,7 @@ Explore the terminal in your browser without downloading or creating an account.
 Verify the download before running it:
 
 ```powershell
-Get-FileHash .\TyumexTerminalNextSetup-1.0.225.exe -Algorithm SHA256
+Get-FileHash .\TyumexStandardDualSetup-1.0.255.exe -Algorithm SHA256
 ```
 
 The printed hash must match the SHA-256 above. If it does not, do not run the file.
@@ -107,20 +107,20 @@ The mode is re-checked every ten minutes. If a check cannot be completed, the te
 
 ## Installation
 
-1. Download `TyumexTerminalNextSetup-1.0.225.exe` from the [latest release](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) and check its SHA-256.
-2. Run the installer. It installs into `%LOCALAPPDATA%\Programs\Tyumex Terminal Next` and creates a desktop shortcut, isolated from other Tyumex installations.
-3. Start **Tyumex Terminal Next**.
-4. For Binance, Hyperliquid and exchange API charts, pick the source and symbol in the chart header. Nothing else is required.
+1. Download `TyumexStandardDualSetup-1.0.255.exe` from the [latest release](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) and check its SHA-256.
+2. Run the installer. It installs into `D:\Codex-Apps\Tyumex Standard Dual` and creates a desktop shortcut, isolated from other Tyumex installations.
+3. Start **Tyumex Standard Dual**.
+4. For Binance, Bybit and exchange API charts, pick the source and symbol in the chart header. Nothing else is required.
 5. For MetaTrader charts, open settings and add the full path to your broker terminal: `terminal64.exe` for MetaTrader 5, `terminal.exe` for MetaTrader 4. The platform follows the file you pick. Keep that MetaTrader running and logged in.
 
-Running a newer installer over an existing installation updates it in place. The license, MetaTrader profiles, workspace settings and managed-position state live under `%LOCALAPPDATA%\Tyumex Terminal\data` and survive updates.
+To update an existing Standard Dual installation, select its current installation folder.
 
 No separate Python or Node.js installation is needed. Internet access is required for exchange data. MetaTrader data and trading require a locally installed and authorized MetaTrader 4 or MetaTrader 5 terminal.
 
 ## Requirements
 
 - Windows 10 or 11, 64-bit.
-- Internet connection for Binance, Hyperliquid and exchange API market data.
+- Internet connection for Binance, Bybit and exchange API market data.
 - MetaTrader 4 or MetaTrader 5, installed and logged in, for MetaTrader charts and trading.
 - A personal access code from [@Tyumex_bot](https://t.me/Tyumex_bot).
 
@@ -153,6 +153,3 @@ Access codes, current builds, activation questions and feedback: [@Tyumex_bot](h
 
 The product site, the live demo and the license owner's cabinet: [tyumextrading.pro](https://tyumextrading.pro/).
 
----
-
-<sub>Keywords: trading terminal, Windows trading terminal, desktop trading software, multi-chart trading platform, order flow terminal, footprint chart, cluster volume, volume delta, tick charts, second candles, 20s and 30s timeframes, custom timeframes, depth-style price levels, bar replay simulator, scalping software, day trading, intraday trading, position sizing, risk management, stop-loss planner, break-even automation, technical indicators, SMA, EMA, RSI, MACD, Bollinger Bands, chart drawing tools, MetaTrader 4, MT4, MetaTrader 5, MT5, MetaTrader order sending, MT4 expert advisor bridge, Binance, Binance Spot, Binance USD-M Futures, Bybit, crypto trading terminal, forex terminal, futures terminal, CME, COMEX, MOEX, NQ, MNQ, ES, XAUUSD, BTCUSDT, ETHUSDT, index futures, market data, terminal for traders.</sub>

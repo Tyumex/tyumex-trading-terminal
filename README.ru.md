@@ -1,6 +1,6 @@
-# Tyumex Terminal
+# Tyumex Standard Dual
 
-Торговый терминал для Windows: анализ рынка на нескольких графиках одновременно. В одном рабочем пространстве живут независимые панели, каждая на своём источнике данных: Binance Spot, Binance USD-M Futures, Bybit, биржевой API для инструментов CME и MOEX, локальные терминалы MetaTrader 4 и MetaTrader 5. Заявки уходят в MetaTrader или Bybit прямо с графика.
+В Standard Dual можно переключаться между торговым терминалом и аналитикой в одном приложении. Включите Telegram-оповещения, чтобы получить сообщение, когда цена пересечёт заданный уровень или коснётся зоны Tyumex. Звук на компьютере настраивается отдельно.
 
 [![Живое демо](https://img.shields.io/badge/%D0%96%D0%B8%D0%B2%D0%BE%D0%B5_%D0%B4%D0%B5%D0%BC%D0%BE-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C_%D0%B2_%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%B5-2EACBC?style=for-the-badge)](https://demo.tyumextrading.pro/)
 [![Сайт](https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
@@ -31,9 +31,9 @@
 
 | | |
 |---|---|
-| Версия | **1.0.225** |
-| Файл | `TyumexTerminalNextSetup-1.0.225.exe` |
-| SHA-256 | `A7A0CA807023D5574B99475ED0C48413C7E4D7967C818FEE53C96C894E2BEB16` |
+| Версия | **1.0.255** |
+| Файл | `TyumexStandardDualSetup-1.0.255.exe` |
+| SHA-256 | `2DF953817ED7E68F165C3A503A792FFAF91E7614135E5D700B01242C2E6FDFB4` |
 | Платформа | Windows 10 / 11, 64-бит |
 
 **[Скачать последний релиз](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)**
@@ -41,7 +41,7 @@
 Перед запуском проверьте файл:
 
 ```powershell
-Get-FileHash .\TyumexTerminalNextSetup-1.0.225.exe -Algorithm SHA256
+Get-FileHash .\TyumexStandardDualSetup-1.0.255.exe -Algorithm SHA256
 ```
 
 Выведенный хеш должен совпасть с SHA-256 выше. Если не совпадает, файл запускать нельзя.
@@ -106,20 +106,20 @@ Get-FileHash .\TyumexTerminalNextSetup-1.0.225.exe -Algorithm SHA256
 
 ## Установка
 
-1. Скачайте `TyumexTerminalNextSetup-1.0.225.exe` из [последнего релиза](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) и проверьте SHA-256.
-2. Запустите установщик. Он поставит терминал в `%LOCALAPPDATA%\Programs\Tyumex Terminal Next` и создаст ярлык на рабочем столе, отдельно от других установок Tyumex.
-3. Запустите **Tyumex Terminal Next**.
-4. Для Binance, Hyperliquid и биржевого API выберите источник и символ в шапке графика. Больше ничего не нужно.
+1. Скачайте `TyumexStandardDualSetup-1.0.255.exe` из [последнего релиза](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) и проверьте SHA-256.
+2. Запустите установщик. Он поставит терминал в `D:\Codex-Apps\Tyumex Standard Dual` и создаст ярлык на рабочем столе, отдельно от других установок Tyumex.
+3. Запустите **Tyumex Standard Dual**.
+4. Для Binance, Bybit и биржевого API выберите источник и символ в шапке графика. Больше ничего не нужно.
 5. Для MetaTrader откройте настройки и добавьте полный путь к терминалу брокера: `terminal64.exe` для MetaTrader 5, `terminal.exe` для MetaTrader 4. Платформа определяется выбранным файлом. Этот MetaTrader должен быть запущен и авторизован.
 
-Установщик новой версии запускается поверх старой и обновляет её на месте. Лицензия, профили MetaTrader, настройки рабочего пространства и состояние сопровождаемых позиций лежат в `%LOCALAPPDATA%\Tyumex Terminal\data` и обновление переживают.
+При обновлении установленной редакции Standard Dual выберите её текущую папку.
 
 Отдельные установки Python или Node.js не нужны. Для биржевых данных нужен интернет. Для котировок и торговли через MetaTrader нужен локально установленный и авторизованный MetaTrader 4 или MetaTrader 5.
 
 ## Требования
 
 - Windows 10 или 11, 64-бит.
-- Интернет для данных Binance, Hyperliquid и биржевого API.
+- Интернет для данных Binance, Bybit и биржевого API.
 - MetaTrader 4 или MetaTrader 5, установлен и авторизован, для графиков и торговли через MetaTrader.
 - Персональный код доступа от [@Tyumex_bot](https://t.me/Tyumex_bot).
 
@@ -152,6 +152,3 @@ Get-FileHash .\TyumexTerminalNextSetup-1.0.225.exe -Algorithm SHA256
 
 Сайт продукта, живое демо и кабинет владельца лицензии: [tyumextrading.pro](https://tyumextrading.pro/).
 
----
-
-<sub>Ключевые слова: торговый терминал, терминал для трейдинга, программа для торговли на Windows, несколько графиков в одном окне, кластерный анализ, футпринт, кластерный объём, объёмный анализ, дельта объёма, order flow, уровни в стиле стакана, тиковые графики, секундные свечи, таймфреймы 20с и 30с, нестандартные таймфреймы, реплей истории, симулятор торговли, скальпинг, внутридневная торговля, интрадей, расчёт лота, риск-менеджмент, планировщик сделки от стоп-лосса, перевод в безубыток, технические индикаторы, SMA, EMA, RSI, MACD, Bollinger Bands, инструменты рисования, MetaTrader 4, МетаТрейдер 4, MT4, МТ4, MetaTrader 5, МетаТрейдер 5, MT5, МТ5, торговля через MetaTrader, советник для MT4, Binance, Бинанс, Binance Spot, Binance USD-M Futures, Bybit, криптовалютный терминал, форекс терминал, терминал для фьючерсов, CME, COMEX, MOEX, МОЕХ, Мосбиржа, NQ, MNQ, ES, XAUUSD, золото, BTCUSDT, ETHUSDT, индексные фьючерсы, биржевые котировки, рабочее место трейдера.</sub>
