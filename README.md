@@ -1,155 +1,253 @@
-# Tyumex Standard Dual
+<div align="center">
 
-Standard Dual brings trading and analytics into one Windows application. Switch between the two workspaces and enable Telegram alerts when price crosses a level or touches a Tyumex zone. Desktop sound can be set independently.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.png">
+  <img alt="Tyumex Standard Dual — Trading & Analytics Desktop Terminal for Windows" src="docs/media/hero-banner-dark.png" width="100%">
+</picture>
 
-[![Live demo](https://img.shields.io/badge/Live_demo-open_in_browser-2EACBC?style=for-the-badge)](https://demo.tyumextrading.pro/)
+<br>
+
+**Trading and analytics in one native Windows workspace — tick-built second candles, cluster volume, 300-level order book, bar replay, MetaTrader 4/5 & Bybit execution, and Telegram alerts.**
+
+<br>
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_in_Browser-2EACBC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://demo.tyumextrading.pro/)
+[![Download v1.0.262](https://img.shields.io/badge/Download-v1.0.262_Windows-D4A14B?style=for-the-badge&logo=windows&logoColor=05080F)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Website](https://img.shields.io/badge/Website-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
-[![Download](https://img.shields.io/github/v/release/Tyumex/tyumex-trading-terminal?style=for-the-badge&label=Download&color=1F2937)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
+[![Discussions](https://img.shields.io/badge/Community-Discussions-6E40C9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/discussions)
 
-[![Tyumex Terminal working live](docs/demo-live.gif)](https://demo.tyumextrading.pro/)
+[![GitHub Stars](https://img.shields.io/github/stars/Tyumex/tyumex-trading-terminal?style=flat-square&color=D4A14B)](https://github.com/Tyumex/tyumex-trading-terminal/stargazers)
+[![Latest Release](https://img.shields.io/github/v/release/Tyumex/tyumex-trading-terminal?style=flat-square&label=release&color=2EACBC)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/Tyumex/tyumex-trading-terminal/total?style=flat-square&color=10B981)](https://github.com/Tyumex/tyumex-trading-terminal/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows_10_%2F_11_x64-1F2937?style=flat-square)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![License](https://img.shields.io/badge/license-Proprietary-374151?style=flat-square)](LICENSE)
 
-<sub>Recorded in the public demo, not a mockup: live exchange data, cluster volume, zones and a 300-level depth ladder. Click the image to open the same terminal in your browser.</sub>
+<br>
 
-[Русская версия -> README.ru.md](README.ru.md) · Website: [tyumextrading.pro](https://tyumextrading.pro/)
+[🇷🇺 Русская версия](README.ru.md) · [Live Demo](#-try-it-live-in-your-browser) · [Dual Workspaces](#-two-workspaces-one-application) · [Data Sources](#-markets--data-sources) · [Download](#-download--verify) · [Security](#-security--privacy) · [FAQ](#-faq) · [Discussions](https://github.com/Tyumex/tyumex-trading-terminal/discussions)
 
-This repository publishes the installer, screenshots and setup notes. Application sources are not part of the public package.
+<br>
 
-## Try it live, without installing
+[![Tyumex Standard Dual running on live market data](docs/demo-live.gif)](https://demo.tyumextrading.pro/)
 
-Explore the terminal in your browser without downloading or creating an account. The demo is updated separately from the Windows installer:
+<sub>Recorded directly in the live public demo, not a mockup: real-time exchange streams, intra-bar cluster volume, Tyumex Zones, and a 300-level order book. Click the preview to launch the terminal in your browser.</sub>
 
-**[demo.tyumextrading.pro](https://demo.tyumextrading.pro/)** — or open [tyumextrading.pro](https://tyumextrading.pro/), where the same terminal runs inside the page.
+</div>
 
-- Three panes on live market data: BTCUSDT 1m with a 300-level depth ladder and cluster volume, XAUUSDT 1m with the trading module switched on, and NQ@XCME 30s from the exchange API.
-- Zones and reversal marks are on, drawing tools and indicators work as they do in the product, and the layout can be rearranged.
-- The trading module is real: it sizes the lot from risk and puts the stop and target on the chart. Sending an order answers "available in the paid version" — nothing is ever executed.
-- Not open in the demo: terminal settings, MetaTrader sources, the bar replay simulator and order execution. Data comes from Binance and the exchange API only.
-- A session lasts 20 minutes and 20 visitors are served at a time; a seat comes back 90 seconds after a tab is closed.
-- The demo interface is in Russian.
+---
 
-## Download
+> **Note:** This repository publishes the official Windows installer, release checksums, documentation, and community issue/discussion tracker. Application source code is proprietary and not included in the public distribution (see [LICENSE](LICENSE)).
 
-| | |
+---
+
+## ⚡ Two Workspaces, One Application
+
+**Tyumex Standard Dual** unites a fast order-flow trading workspace and an independent technical analytics workspace inside a single desktop shell (`v1.0.262` with the new Pro UI by default):
+
+| Workspace | Built For | Core Capabilities |
+|---|---|---|
+| **Trading Workspace** | Active intraday execution, order flow & multi-broker routing | Multi-pane layouts (1–8 charts), **20s / 30s** tick-built candles, intra-bar **cluster volume**, **300-level DOM**, Tyumex Zones, **MT4 / MT5 & Bybit** execution, stop-loss risk planner, server-pinned daily loss limit, trade copier, and **Telegram alerts** |
+| **Analytics Workspace** | Broader market structure, indicators & strategy review | Dedicated charting tab with technical indicators, custom scripts, multi-timeframe analysis, and bar-by-bar review — remains accessible even in Viewer mode |
+
+---
+
+## 📸 Visual Showcase
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/media/feature-dual.png" alt="Dual Workspaces: Trading and Analytics" width="100%">
+      <p align="center"><b>Dual Workspaces</b> — Switch between live Trading and Analytics in one window</p>
+    </td>
+    <td width="50%">
+      <img src="docs/media/feature-orderflow.png" alt="Cluster Volume, Second Bars and 300-Level DOM" width="100%">
+      <p align="center"><b>Order Flow &amp; DOM</b> — 20s/30s tick candles, intra-bar clusters &amp; 300-level depth</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/media/feature-trading.png" alt="Stop-Loss Risk Planner and Order Execution" width="100%">
+      <p align="center"><b>Risk-First Execution</b> — Compact trade panel, SL-based lot sizing &amp; Safe Mode</p>
+    </td>
+    <td width="50%">
+      <img src="docs/media/feature-replay.png" alt="Bar Replay Simulator" width="100%">
+      <p align="center"><b>Bar Replay Simulator</b> — Rehearse entries bar-by-bar with exchange leverage</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🌐 Markets & Data Sources
+
+Mix any supported feed across independent panes in the same workspace — each pane keeps its own symbol, timeframe, indicators, and execution link:
+
+| Source | Markets | Second Bars (`20s` / `30s`) | Clusters & DOM | Order Execution | Setup |
+|---|---|---|---|---|---|
+| **Binance** | Spot & USD-M Futures | Tick-built + M1 backfill | Cluster volume + 300-level DOM | Analysis & Replay | Out of the box |
+| **Bybit** | Spot & USDT Perpetual | Tick-built + M1 backfill | Cluster volume + DOM | Real orders via DPAPI-encrypted key | Optional API key |
+| **Exchange API** | CME (e.g. `NQ@XCME`) & MOEX | Tick-built + M1 backfill | Cluster volume + depth levels | Personal token (optional) | Out of the box |
+| **MetaTrader 5** | Up to 4 local broker terminals | Tick-built + M1 backfill | Depth-style levels | Full chart trading & risk guards | Point to `terminal64.exe` |
+| **MetaTrader 4** | Up to 4 local broker terminals | Live stream + M1 backfill | — (MT4 has no DOM) | Full chart trading & risk guards | Point to `terminal.exe` |
+
+---
+
+## 🛠 Key Features
+
+### 📊 Charts & Order Flow
+- **Multi-pane workspaces** — Run up to 8 independent charts simultaneously; instrument catalog is cached locally on disk for instant search.
+- **Instant second-level charts** — `20s` and `30s` candles built from ticks, pre-filled from M1 history on load so you never stare at an empty chart.
+- **Full timeframe stack** — `20s`, `30s`, `1m`, `3m`, `5m`, `15m`, `30m`, `1h`, `4h`, `1D`, plus structural Renko / Range modes.
+- **Cluster volume & DOM** — Intra-bar volume at price with auto-scaling labels, session overlays, Tyumex Zones, and a 300-level depth ladder.
+- **12 shared drawing tools** — Trend line, ray, horizontal/vertical lines, rectangle, ellipse, triangle, arrow, text, measure, selector, and eraser; drawings anchor to price & time across symbol/timeframe switches.
+- **Built-in indicators** — `SMA`, `EMA`, `RSI`, `MACD`, `Bollinger Bands`, plus **Robot EE** and custom color palettes.
+
+### 🎯 Execution, Risk Control & Replay
+- **Direct chart trading** — Market and draggable pending orders for **MetaTrader 4/5** and **Bybit** (Spot without borrowing & USDT Perpetual).
+- **Stop-loss trade planner** — Draw your stop on the chart (or snap to the last 3-candle extremum / fixed points) and lot size automatically scales to your fixed lot, `%` of deposit, or cash risk.
+- **Protection & guards** — Pre-order SL/TP, automated **Break-even** shift, **Safe Mode**, and partial/full position closing from the chart.
+- **Server-pinned daily loss limit** — Once a live account hits its daily loss limit, new entries lock for the day (cannot be bypassed locally); closing and protective management stay active.
+- **Cross-account trade copier** — Mirror every executed action from a master account to follower accounts while recalculating volume from each follower's own balance and risk %.
+- **Bar replay simulator** — Replay historical candles with exchange-native sizing and leverage to drill setups risk-free.
+
+### 🔔 Alerts & Robot EE
+- **Telegram & desktop alerts** — Get instant [@Tyumex_bot](https://t.me/Tyumex_bot) notifications when price crosses a level or touches a Tyumex zone; configure desktop sound independently.
+- **Robot EE** — Open **Indicators → Robot EE** to highlight potential buy/sell entries on closed candles (show all signals or filter to one virtual position at a time, with optional sound alerts).
+
+<div align="center">
+
+[![Robot EE — Nasdaq Case Study & AI Refinement](docs/media/robot-ee-card.png)](https://youtu.be/gAj_rxBEuRc)
+
+<sub>🎬 <b>Watch on YouTube (in Russian):</b> Walking through Nasdaq trades used to refine Robot EE with AI and checking signals on historical data.</sub>
+
+</div>
+
+---
+
+## 🌍 Try It Live in Your Browser
+
+Test **Tyumex Terminal** right now with zero downloads or registration:
+
+👉 **[demo.tyumextrading.pro](https://demo.tyumextrading.pro/)** *(also embedded on [tyumextrading.pro](https://tyumextrading.pro/))*
+
+- **3 live panes:** `BTCUSDT 1m` (300-level DOM + cluster volume), `XAUUSDT 1m` (trading module active), and `NQ@XCME 30s` (live Exchange API).
+- **Real risk planner:** Calculates lot size from risk and places SL/TP visually on the chart (order submission replies *"available in the paid version"* — nothing is ever executed).
+- **Session rules:** 20-minute sessions, up to 20 concurrent visitors; a seat frees up 90 seconds after closing the tab. Demo UI is in Russian.
+
+---
+
+## 📦 Download & Verify
+
+| Property | Value |
 |---|---|
-| Version | **1.0.255** |
-| Package | `TyumexStandardDualSetup-1.0.255.exe` |
-| SHA-256 | `2DF953817ED7E68F165C3A503A792FFAF91E7614135E5D700B01242C2E6FDFB4` |
-| Platform | Windows 10 / 11, 64-bit |
+| **Version** | `1.0.262` (Standard Dual) |
+| **Installer** | `TyumexStandardDualSetup-1.0.262.exe` |
+| **Size** | `138.2 MB` |
+| **Platform** | Windows 10 / 11 (64-bit) |
+| **SHA-256** | `9F4CFA7BFD45EE2F83DF7B0007735B5150E29C28217CAAA74C0043553E150C68` |
 
-**[Download the latest release](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)**
+👉 **[Download the latest release (`v1.0.262-standard-dual`)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)**
 
-Verify the download before running it:
+Verify the installer integrity in PowerShell before running it:
 
 ```powershell
-Get-FileHash .\TyumexStandardDualSetup-1.0.255.exe -Algorithm SHA256
+Get-FileHash .\TyumexStandardDualSetup-1.0.262.exe -Algorithm SHA256
 ```
 
-The printed hash must match the SHA-256 above. If it does not, do not run the file.
+The output hash must match `9F4CFA7BFD45EE2F83DF7B0007735B5150E29C28217CAAA74C0043553E150C68`.
 
-## Robot EE
+### Quick Installation
+1. Download `TyumexStandardDualSetup-1.0.262.exe` and verify its SHA-256 checksum.
+2. Run the installer (default path: `%LOCALAPPDATA%\Programs\Tyumex Standard Dual`). No separate Python or Node.js runtime is required.
+3. Launch **Tyumex Standard Dual** and activate your personal access code via [@Tyumex_bot](https://t.me/Tyumex_bot) or your [client cabinet](https://tyumextrading.pro/cabinet.html).
+4. **Crypto & Exchange API:** pick a source and symbol in the chart header — works immediately.
+5. **MetaTrader 4 / 5:** open Settings, specify the path to your running, logged-in `terminal64.exe` (MT5) or `terminal.exe` (MT4).
 
-Open **Indicators → Robot EE** to see potential buy and sell entries on closed candles. Choose all signals or one virtual position at a time, and enable sound alerts for new signals if needed. You decide whether to enter a trade.
+> Signed in-app updates are built into Standard Dual (`v1.0.253+`). Installing a newer release over your existing folder preserves all settings and layouts.
 
-The video walks through the Nasdaq trades I used to refine Robot EE with AI and shows how I check the signals on historical data. The trade handoff to the AI agent is shown in the Author edition. [Watch on YouTube (in Russian)](https://youtu.be/gAj_rxBEuRc)
+---
 
-## Access
+## 🔑 Access Modes
 
-The terminal opens without a code, but it will not load new market data or accept new orders until a personal access code is activated. Existing positions can still be closed and protected without a code, so an expired key never traps you in a trade.
+The terminal launches without a key, but live data loading and new orders require an active personal access code (issued for 28 days via [@Tyumex_bot](https://t.me/Tyumex_bot), or a 7-day trial via [tyumextrading.pro](https://tyumextrading.pro/)).
 
-Codes are issued for 28 days by the official Telegram bot and are never published here:
-
-**[Open @Tyumex_bot](https://t.me/Tyumex_bot)**
-
-## Features
-
-### Charts and data
-- Multiple independent panes in one workspace, each with its own source, symbol and timeframe.
-- Binance Spot, Binance USD-M Futures and Bybit.
-- Exchange API data for CME and MOEX instruments, including index futures such as NQ.
-- Up to four local MetaTrader broker slots, MetaTrader 4 or MetaTrader 5, each pointed at your own installed terminal.
-- Timeframes from 20s and 30s candles built out of ticks through 1m, 3m, 5m, 15m, 30m, 1h, 4h and 1D.
-- Second-level history is filled from minute data on load, so a chart is usable immediately instead of waiting for ticks.
-- Live streaming candles, session overlays and depth-style price levels.
-- Cluster volume: traded volume per price inside each candle, with its own controls and labels that shrink to fit.
-- Instrument catalog cached on disk, so symbol search stays usable when the data service is slow.
-
-### Analysis
-- Built-in SMA, EMA, RSI, MACD and Bollinger Bands.
-- Twelve drawing tools shared across panes: trend line, ray, horizontal and vertical lines, rectangle, ellipse, triangle, arrow, text, measure, plus a selector and an eraser.
-- One-shot mode returns to the cursor after a single drawing; the eraser clears a chart without hunting for individual objects.
-- Drawings are anchored to price and time, so they survive timeframe and symbol switching.
-- Palette color picker for chart and drawing colors.
-
-### Trading through MetaTrader and Bybit
-- Bybit Spot (without borrowing) and Bybit USDT Perpetual trade with real orders from the chart; the API key is protected by Windows DPAPI and cannot withdraw funds.
-- Market and pending orders, with pendings draggable directly on the chart.
-- Position sizing from a fixed lot, a percentage of the deposit, or a cash amount.
-- Stop-loss trade planner: draw the stop on the chart and the volume follows it. The stop itself can come from the extremum of the last three candles, a fixed number of points, or the plan drawn on the chart.
-- Stop Loss and Take Profit set before the order is sent.
-- Break-even shift and Safe Mode guards.
-- Daily risk control: the loss limit for a live account is pinned on the server for the day, so clearing local files or rewinding the clock cannot reset it. A triggered lock stops new entries only; closing, Safe mode and break-even keep working.
-- Trade copier between accounts: every executed action of a master account is mirrored onto the chosen follower accounts. The copy keeps the instrument, direction and the master's Stop Loss and Take Profit, and its volume is sized from the follower's own balance and risk percent.
-- Position and order management from the chart, including partial and full close.
-- Bar replay simulator: replay history bar by bar with exchange-native order sizing and leverage, to rehearse an entry without risking an account.
-
-![Tyumex Terminal workspace](docs/terminal-workspace.png)
-
-## Access modes
-
-| Mode | What it opens |
+| Mode | Access Scope |
 |---|---|
-| Full | All features, trading on demo accounts. |
-| Partner | Demo accounts plus one linked live account. |
-| Viewer | Minute charts only; trading and closed features unavailable. |
+| **Full** | All charts, order flow, bar replay, and trading on demo accounts |
+| **Partner** | Everything in Full + one linked live broker account |
+| **Viewer** | Minute+ charts only; trading and closed features disabled (Analytics tab stays available) |
 
-The mode is re-checked every ten minutes. If a check cannot be completed, the terminal falls back to the narrowest mode rather than opening more than the honest one.
+> **Safety guarantee:** Existing positions can **always** be closed and protected even without an active code — an expired key never traps you in a trade.
 
-## Installation
+---
 
-1. Download `TyumexStandardDualSetup-1.0.255.exe` from the [latest release](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) and check its SHA-256.
-2. Run the installer. It installs into `D:\Codex-Apps\Tyumex Standard Dual` and creates a desktop shortcut, isolated from other Tyumex installations.
-3. Start **Tyumex Standard Dual**.
-4. For Binance, Bybit and exchange API charts, pick the source and symbol in the chart header. Nothing else is required.
-5. For MetaTrader charts, open settings and add the full path to your broker terminal: `terminal64.exe` for MetaTrader 5, `terminal.exe` for MetaTrader 4. The platform follows the file you pick. Keep that MetaTrader running and logged in.
+## 🔒 Security & Privacy
 
-To update an existing Standard Dual installation, select its current installation folder.
+- **Localhost-only UI:** Serves strictly on `127.0.0.1` — nothing is exposed to your local network.
+- **Web attack protection:** Built-in DNS-rebinding checks, `Content-Security-Policy` headers, and CSRF validation block external browser access.
+- **Hardware-bound encryption:** Broker credentials and API secrets are encrypted via **Windows DPAPI** (bound to your Windows user account). Bybit keys require no withdrawal permissions.
+- **Zero credential leakage:** Logins, account numbers, and local terminal paths never leave your machine.
+- **Signed update manifests:** Standard Dual verifies RSA-signed update manifests before applying updates.
 
-No separate Python or Node.js installation is needed. Internet access is required for exchange data. MetaTrader data and trading require a locally installed and authorized MetaTrader 4 or MetaTrader 5 terminal.
+See [SECURITY.md](SECURITY.md) for vulnerability reporting guidelines.
 
-## Requirements
+---
 
-- Windows 10 or 11, 64-bit.
-- Internet connection for Binance, Bybit and exchange API market data.
-- MetaTrader 4 or MetaTrader 5, installed and logged in, for MetaTrader charts and trading.
-- A personal access code from [@Tyumex_bot](https://t.me/Tyumex_bot).
+## ❓ FAQ
 
-## Security and privacy
+<details>
+<summary><b>Can I try Tyumex Standard Dual for free?</b></summary>
+Yes. You can test the live browser demo at <a href="https://demo.tyumextrading.pro/">demo.tyumextrading.pro</a> with no account, or register on <a href="https://tyumextrading.pro/">tyumextrading.pro</a> for a 7-day Full trial.
+</details>
 
-- The application serves its interface on `127.0.0.1` only. Nothing is exposed to the local network.
-- Requests are checked against DNS-rebinding attacks, so a web page cannot reach the terminal through your browser.
-- A Content-Security-Policy header and CSRF checks protect the local interface.
-- Broker credentials and API secrets are stored encrypted with Windows DPAPI, bound to your Windows account.
-- Text coming from a broker is escaped everywhere it is displayed.
-- Exchange market data works out of the box without any account of yours. To trade through the exchange API instead of MetaTrader, add your own token in settings and enable the personal token option.
-- No trading credentials, account numbers or terminal paths leave your machine.
+<details>
+<summary><b>Why is the application source code not in this repository?</b></summary>
+Tyumex Standard Dual is proprietary commercial software. This repository distributes the verified Windows installer, checksums, documentation, and hosts community bug reports and Discussions.
+</details>
 
-When reporting an issue, never post broker credentials, account numbers, license codes or local terminal paths, and blur them in screenshots.
+<details>
+<summary><b>How does trading through MetaTrader 4 / 5 work?</b></summary>
+Your local MT4 or MT5 terminal stays running and logged in on your PC. Broker credentials never leave MetaTrader; Tyumex routes chart orders locally to your chosen terminal slot.
+</details>
 
-## Notes
+<details>
+<summary><b>What happens if my access code expires while I have an open trade?</b></summary>
+You can always close, partially close, or adjust protection on already open positions. Only new entries and live data loading pause until renewal.
+</details>
 
-- Enter the exact symbol name used by your broker in MetaTrader. Broker naming differs.
-- A MetaTrader 4 source has no market depth, so depth-style levels are not offered for it, and MT4 brokers publish no tick history: second-level bars are collected from the live stream while the terminal is open, and older bars come from M1.
-- Buy and Sell controls send the order immediately. Check volume, Stop Loss and Take Profit before clicking.
-- The terminal is a trading workspace, not a signal service. It gives no advice and guarantees no profit. All trading decisions and their outcomes are yours.
+<details>
+<summary><b>Is Tyumex Standard Dual a signal service or automated trading bot?</b></summary>
+No. It is a professional charting, order-flow, and execution workspace. Robot EE highlights potential setups on closed candles, but all trading decisions and outcomes are yours.
+</details>
 
-## License
+<details>
+<summary><b>Are macOS or Linux builds available?</b></summary>
+No. The desktop terminal targets 64-bit Windows 10 and 11. However, the live browser demo and client cabinet work from any OS.
+</details>
 
-Proprietary commercial software, not open source. The installer published here is licensed for personal use with an active access code; redistribution, resale, reverse engineering and modification are not permitted. See [LICENSE](LICENSE).
+---
 
-## Support
+## 💬 Community, Support & License
 
-Access codes, current builds, activation questions and feedback: [@Tyumex_bot](https://t.me/Tyumex_bot).
+- **Discussions & Ideas:** [GitHub Discussions](https://github.com/Tyumex/tyumex-trading-terminal/discussions) — ask questions, share setups, and vote on upcoming features.
+- **Bug Reports:** [Open an Issue](https://github.com/Tyumex/tyumex-trading-terminal/issues/new/choose) *(never post account numbers, API keys, or license codes)*.
+- **Access Codes & Direct Support:** [@Tyumex_bot](https://t.me/Tyumex_bot) · [tyumextrading.pro](https://tyumextrading.pro/).
+- **License:** Proprietary commercial software. See [LICENSE](LICENSE) for full terms.
 
-The product site, the live demo and the license owner's cabinet: [tyumextrading.pro](https://tyumextrading.pro/).
+<div align="center">
 
+<br>
+
+### ⭐ If Tyumex Standard Dual helps your trading workflow, consider starring this repository!
+
+<a href="https://star-history.com/#Tyumex/tyumex-trading-terminal&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Tyumex/tyumex-trading-terminal&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Tyumex/tyumex-trading-terminal&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Tyumex/tyumex-trading-terminal&type=Date" width="640" />
+  </picture>
+</a>
+
+</div>

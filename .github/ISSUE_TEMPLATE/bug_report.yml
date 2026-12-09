@@ -1,0 +1,75 @@
+name: Bug Report / Сообщить об ошибке
+description: Report a bug or unexpected behavior in Tyumex Standard Dual
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **Tyumex Standard Dual**!
+        ⚠️ **Privacy warning:** Never post broker logins, account numbers, API keys, license codes, or local paths containing your Windows username. Blur sensitive details on screenshots.
+  - type: dropdown
+    id: workspace
+    attributes:
+      label: Workspace / Пространство
+      options:
+        - Trading Workspace
+        - Analytics Workspace
+        - Both / Installer / Shell
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Data Source / Источник данных
+      options:
+        - Binance Spot / Futures
+        - Bybit Spot / Perpetual
+        - Exchange API (CME / MOEX)
+        - MetaTrader 5
+        - MetaTrader 4
+        - Bar Replay Simulator
+        - Other / UI
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version / Версия терминала
+      description: Found in the bottom status bar or Settings → About.
+      placeholder: "e.g. 1.0.262"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System / ОС
+      options:
+        - Windows 11 (64-bit)
+        - Windows 10 (64-bit)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / Что произошло?
+      description: Clear and concise description of the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Шаги воспроизведения
+      placeholder: |
+        1. Open...
+        2. Select symbol...
+        3. Click...
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy Check / Проверка приватности
+      options:
+        - label: I confirmed there are no account numbers, API keys, license codes, or personal credentials in this report or screenshots.
+          required: true

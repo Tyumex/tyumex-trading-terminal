@@ -1,0 +1,35 @@
+name: Feature Request / Предложить идею
+description: Suggest an indicator, chart feature, broker workflow, or UI improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for **Tyumex Standard Dual**? Share it below or start an open conversation in [GitHub Discussions](https://github.com/Tyumex/tyumex-trading-terminal/discussions)!
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Раздел
+      options:
+        - Charts & Order Flow (Clusters / DOM)
+        - Trading & Risk Management
+        - Analytics Workspace
+        - Bar Replay Simulator
+        - Telegram Alerts & Robot EE
+        - UI / UX & Performance
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow or problem does this solve? / Какую задачу это решает?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution / Предлагаемое решение
+    validations:
+      required: true

@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 GitHub Discussions (Q&A & Ideas)
+    url: https://github.com/Tyumex/tyumex-trading-terminal/discussions
+    about: Ask questions, share chart setups, and discuss new features with the community
+  - name: 🌐 Live Browser Demo (No Install)
+    url: https://demo.tyumextrading.pro/
+    about: Try Tyumex Terminal directly in your browser on live market data
+  - name: 🤖 Telegram Support & Access (@Tyumex_bot)
+    url: https://t.me/Tyumex_bot
+    about: License activation, access codes, account linking, and direct support
+  - name: 🌍 Official Website & Client Cabinet
+    url: https://tyumextrading.pro/
+    about: Product overview, documentation, partner brokers, and client area
