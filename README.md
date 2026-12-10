@@ -229,6 +229,17 @@ No. The desktop terminal targets 64-bit Windows 10 and 11. However, the live bro
 
 ---
 
+## 🌐 Official Website & Feature Guides
+
+- [Official Website (EN)](https://tyumextrading.pro/en.html) · [Русская версия](https://tyumextrading.pro/)
+- [Cluster Volume & Footprint Charts](https://tyumextrading.pro/cluster-volume-en.html)
+- [20s & 30s Second Candles, Renko & Range](https://tyumextrading.pro/second-candles-en.html)
+- [MetaTrader 4 & 5 Chart Trading & Risk Control](https://tyumextrading.pro/metatrader-trading-en.html)
+- [Dual-Chart Bar Replay Simulator](https://tyumextrading.pro/replay-simulator-en.html)
+- [Partner Brokers (Tickmill & RoboForex)](https://tyumextrading.pro/brokers-en.html)
+
+---
+
 ## 💬 Community, Support & License
 
 - **Discussions & Ideas:** [GitHub Discussions](https://github.com/Tyumex/tyumex-trading-terminal/discussions) — ask questions, share setups, and vote on upcoming features.

@@ -229,6 +229,17 @@ Tyumex Standard Dual — проприетарный коммерческий п�
 
 ---
 
+## 🌐 Официальный сайт и обзоры возможностей
+
+- [Официальный сайт Tyumex Terminal](https://tyumextrading.pro/) · [English version](https://tyumextrading.pro/en.html)
+- [Кластерный объём и футпринт](https://tyumextrading.pro/cluster-volume.html)
+- [Секундные свечи 20s/30s, Renko и Range](https://tyumextrading.pro/second-candles.html)
+- [Торговля в MetaTrader 4 и 5 с графика и контроль риска](https://tyumextrading.pro/metatrader-trading.html)
+- [Парный симулятор реплея истории](https://tyumextrading.pro/replay-simulator.html)
+- [Брокеры-партнёры (Tickmill и RoboForex)](https://tyumextrading.pro/brokers.html)
+
+---
+
 ## 💬 Сообщество, поддержка и лицензия
 
 - **Обсуждения и идеи:** [GitHub Discussions](https://github.com/Tyumex/tyumex-trading-terminal/discussions) — вопросы по настройке, идеи функций и обмен опытом.
