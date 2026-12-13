@@ -1,6 +1,20 @@
 # Changelog
 
-All notable releases of **Tyumex Standard Dual** (`Tyumex/tyumex-trading-terminal`) are documented in this file.
+All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are documented in this file.
+
+---
+
+## [v3.1.0] — 2026-12-13
+
+### Highlights
+- **Tyumex Flow 3.1.0:** Next-generation native Windows trading terminal replacing Standard Dual with a unified Obsidian & Gold dark workspace, collapsed indicator legends, and faster multi-chart rendering.
+- **Author Indicators Suite:** **Tyumex Zone (`ZZ` / `zz`)**, **Cluster Volume** (`bodySuperMaximum`), **Hammer**, and **Impulse** candles.
+- **15+ Exchanges & up to 7 MT4/MT5 Terminals:** Unified order routing, 4-candle auto-stop, risk-based lot sizing, Safe Mode, bar-by-bar Replay Simulator, Trade Journal, and Pine Script v6 Studio.
+- **Live Browser Showcase:** Upgraded public web showcase powered by Tyumex Flow 3.1.0 with server-side zone calculation.
+
+### Installer
+- `TyumexFlowSetup-3.1.0.exe` (Windows 10/11 x64, 130.4 MB)
+- SHA-256: `505e3875e00b64be0823985c50df4e309517136198b8b91627c5f558568ba374`
 
 ---
 
@@ -29,8 +43,8 @@ All notable releases of **Tyumex Standard Dual** (`Tyumex/tyumex-trading-termina
 ## Earlier Standard Milestones
 
 - **v1.0.240** (2026-11-26) — Stability and feed synchronization updates.
-- **v1.0.224 – v1.0.231** (2026-11-19 – 2026-11-22) — Server-pinned daily risk control, Robot EE refinements.
-- **v1.0.205** (2026-11-08) — Robot EE indicator and price/zone alerts.
+- **v1.0.224 – v1.0.231** (2026-11-19 – 2026-11-22) — Server-pinned daily risk control and indicator refinements.
+- **v1.0.205** (2026-11-08) — Custom indicator updates and price/zone alerts.
 - **v1.0.179** (2026-10-16) — Dual chart enhancements and 4 GB local history cache.
 - **v1.0.175** (2026-10-01) — Adaptive Renko/Range modes, POC/VAH/VAL profiles, background tick loading, and second-based archive replay.
 - **v1.0.158** (2026-09-23) — Bybit Spot & USDT Perpetual trading, unified stop planner, tick-built second candles.

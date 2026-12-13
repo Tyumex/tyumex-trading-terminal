@@ -3,22 +3,22 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-ru-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-ru-light.png">
-  <img alt="Tyumex Standard Dual — Торговый и аналитический терминал для Windows" src="docs/media/hero-banner-ru-dark.png" width="100%">
+  <img alt="Tyumex Flow 3.1.0 — Торговый order-flow терминал для Windows" src="docs/media/hero-banner-ru-dark.png" width="100%">
 </picture>
 
 <br>
 
-**Торговля и аналитика в одном приложении для Windows: секундные свечи из тиков, кластерный объём, стакан на 300 уровней, симулятор реплея, исполнение через MetaTrader 4/5 и Bybit и Telegram-оповещения.**
+**Профессиональный order-flow терминал для Windows: авторские зоны Tyumex Zone, кластерный объём, секундные свечи 20s/30s, авто-стоп по 4 свечам, симулятор Replay, журнал сделок, Pine Script v6 Studio, 15+ бирж и до 7 счетов MT4/MT5.**
 
 <br>
 
-[![Живое демо](https://img.shields.io/badge/Живое_демо-Открыть_в_браузере-2EACBC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://demo.tyumextrading.pro/)
-[![Скачать v1.0.262](https://img.shields.io/badge/Скачать-v1.0.262_Windows-D4A14B?style=for-the-badge&logo=windows&logoColor=05080F)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Живое демо](https://img.shields.io/badge/Живое_демо-Открыть_в_браузере-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
+[![Скачать v3.1.0](https://img.shields.io/badge/Скачать-v3.1.0_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Сайт](https://img.shields.io/badge/Сайт-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
+[![Документация](https://img.shields.io/badge/Руководство-Flow_Docs-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
-[![Обсуждения](https://img.shields.io/badge/Сообщество-Discussions-6E40C9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/discussions)
 
-[![GitHub Stars](https://img.shields.io/github/stars/Tyumex/tyumex-trading-terminal?style=flat-square&color=D4A14B)](https://github.com/Tyumex/tyumex-trading-terminal/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/Tyumex/tyumex-trading-terminal?style=flat-square&color=E5B96A)](https://github.com/Tyumex/tyumex-trading-terminal/stargazers)
 [![Latest Release](https://img.shields.io/github/v/release/Tyumex/tyumex-trading-terminal?style=flat-square&label=релиз&color=2EACBC)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/Tyumex/tyumex-trading-terminal/total?style=flat-square&label=скачивания&color=10B981)](https://github.com/Tyumex/tyumex-trading-terminal/releases)
 [![Platform](https://img.shields.io/badge/платформа-Windows_10_%2F_11_x64-1F2937?style=flat-square)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
@@ -26,30 +26,44 @@
 
 <br>
 
-[🇺🇸 English version](README.md) · [Живое демо](#-посмотреть-без-установки) · [Два пространства](#-два-пространства-в-одном-приложении) · [Источники данных](#-рынки-и-источники-данных) · [Скачать](#-скачать-и-проверить) · [Безопасность](#-безопасность-и-приватность) · [FAQ](#-частые-вопросы) · [Discussions](https://github.com/Tyumex/tyumex-trading-terminal/discussions)
+[🇺🇸 English version](README.md) · [Живая витрина](#-посмотреть-в-браузере-без-установки) · [Tyumex Zone](#-новый-авторский-индикатор-tyumex-zone) · [Галерея](#-галерея-возможностей) · [Биржи и MT5](#-рынки-и-источники-данных) · [Скачать](#-скачать-и-проверить) · [FAQ](#-частые-вопросы)
 
 <br>
 
-[![Tyumex Standard Dual в работе на живых данных](docs/demo-live.gif)](https://demo.tyumextrading.pro/)
+[![Tyumex Flow 3.1.0 в работе на живых данных](docs/demo-live.gif)](https://www.tyumextrading.pro/showcase/)
 
-<sub>Это реальная запись публичного демо, а не макет: живые биржевые потоки, кластерный объём внутри свечи, зоны Tyumex и стакан на 300 уровней. Щелчок по картинке открывает терминал в браузере.</sub>
+<sub>Реальная запись новой витрины Tyumex Flow 3.1.0: потоки ETHUSDT 1m, Finam CME NQ@XCME 30s и BTCUSDT 15m с кластерами и зонами Tyumex Zone. Нажмите на превью, чтобы открыть витрину в браузере.</sub>
 
 </div>
 
 ---
 
-> **Примечание:** В этом репозитории публикуются официальный установщик для Windows, контрольные суммы SHA-256, документация, журнал релизов и трекер сообщества. Исходный код приложения является проприетарным и не входит в публичный пакет (см. [LICENSE](LICENSE)).
+> **Примечание:** В этом репозитории публикуются официальный установщик **Tyumex Flow** для Windows, контрольные суммы SHA-256, документация, журнал релизов и трекер сообщества. Исходный код приложения и закрытые алгоритмы зон не входят в публичный пакет (см. [LICENSE](LICENSE)).
 
 ---
 
-## ⚡ Два пространства в одном приложении
+## ⚡ Почему трейдеры выбирают Tyumex Flow
 
-**Tyumex Standard Dual** объединяет быстрый торговый терминал и отдельное аналитическое пространство в одной программе (в версии `v1.0.262` по умолчанию включён обновлённый Pro-интерфейс):
+**Tyumex Flow 3.1.0** — быстрое нативное приложение для Windows 10/11 x64 без тормозов браузера и без передачи ваших API-ключей в облако:
 
-| Пространство | Для чего создано | Основные возможности |
-|---|---|---|
-| **Торговый терминал** | Внутридневная торговля, анализ потока ордеров и работа с брокерами | Мультичарт (1–8 панелей), секундные свечи **20s / 30s**, **кластерный объём**, **стакан на 300 уровней**, зоны Tyumex, торговля через **MT4 / MT5 и Bybit**, риск-планер от стопа, серверный лимит убытка на день, копировщик сделок и **Telegram-оповещения** |
-| **Аналитика** | Структура рынка, индикаторы и разбор сценариев | Независимая вкладка с графиками, техническими индикаторами и анализом истории — остаётся доступной даже в режиме просмотра |
+- **15+ бирж + до 7 терминалов MT4/MT5** — Binance Spot/Futures, Bybit, OKX, Kraken, Coinbase, Gate.io, MEXC, Finam (CME / COMEX / MOEX), Alpaca, Oanda, Polymarket и до 7 локальных счетов MetaTrader 4/5 в одном окне.
+- **Мгновенные секундные свечи (`1s`–`30s`) и кластеры** — тиковые бары, футпринт с POC, дисбалансами, аномалиями и выделением супермаксимумов (`bodySuperMaximum`).
+- **Авторские индикаторы Tyumex** — **Tyumex Zone (`ZZ/zz`)**, **Кластерный объём**, **Молот** и **Импульсная свеча** со свёрнутой легендой и быстрыми настройками.
+- **Авто-стоп по 4 свечам и калькулятор риска** — плавающая панель (`BUY / SELL / Линии / Закр.`) ставит стоп-лосс за экстремум 4 последних свечей, считает объём от `%` или `$` риска и поддерживает **Safe Mode** / частичный выход.
+- **Симулятор Replay, журнал сделок и Pine Script v6** — отработка сделок по истории, учёт всех операций с кривой капитала и тепловой картой сессий, плюс локальный редактор Pine v5/v6.
+- **До 13 дней бесплатно** — 3 дня сразу без регистрации + 5 дней за привязку кабинета + 5 дней за Telegram (`@Tyumex_bot`).
+
+---
+
+## 🎯 Новый авторский индикатор: Tyumex Zone
+
+<div align="center">
+  <img src="docs/media/feature-tyumex-zone.png" alt="Tyumex Zone, Кластерный объём, Молот и Импульс в Tyumex Flow 3.1" width="100%">
+</div>
+
+- **Старшие и младшие зоны (`ZZ` / `zz`)** — автоматическое построение зон ликвидности с градиентом тени и снятием при пробое.
+- **Сессионные уровни и уровни дня** — разметка границ **Asia**, **Europe**, **America**, **Pacific** и `MAX / MIN` предыдущего дня.
+- **Звуковые и Telegram-уведомления** — мгновенный сигнал при касании активной зоны.
 
 ---
 
@@ -58,22 +72,22 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="docs/media/feature-dual.png" alt="Два пространства: Торговля и Аналитика" width="100%">
-      <p align="center"><b>Два пространства</b> — мгновенное переключение между торговлей и аналитикой</p>
+      <img src="docs/media/feature-multichart.png" alt="Мультичарт ETHUSDT, NQ@XCME, BTCUSDT" width="100%">
+      <p align="center"><b>Мультичарт 3L</b> — ETHUSDT 1m, CME NQ@XCME 30s и BTCUSDT 15m в одном окне</p>
     </td>
     <td width="50%">
-      <img src="docs/media/feature-orderflow.png" alt="Кластерный объём, секундные свечи и стакан 300 уровней" width="100%">
-      <p align="center"><b>Кластеры и стакан</b> — свечи 20s/30s, объём внутри бара и стакан 300 уровней</p>
+      <img src="docs/media/feature-tyumex-zone.png" alt="Tyumex Zone и кластеры" width="100%">
+      <p align="center"><b>Tyumex Zone и кластеры</b> — зоны ZZ/zz, уровни сессий и объёмы внутри свечей</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="docs/media/feature-trading.png" alt="Торговый модуль и расчёт риска" width="100%">
-      <p align="center"><b>Торговый модуль</b> — компактная панель, лот от стоп-лосса и Safe Mode</p>
+      <img src="docs/media/feature-trading.png" alt="Авто-стоп и линии сделки" width="100%">
+      <p align="center"><b>Торговый модуль</b> — перетаскиваемые линии Вход/SL/TP, авто-лот и Safe Mode</p>
     </td>
     <td width="50%">
-      <img src="docs/media/feature-replay.png" alt="Симулятор реплея истории" width="100%">
-      <p align="center"><b>Симулятор реплея</b> — отработка входов по истории с биржевым плечом</p>
+      <img src="docs/media/feature-replay-journal.png" alt="Симулятор Replay и Журнал сделок" width="100%">
+      <p align="center"><b>Replay и Журнал сделок</b> — кривая доходности, Profit Factor и карта активности</p>
     </td>
   </tr>
 </table>
@@ -82,183 +96,64 @@
 
 ## 🌐 Рынки и источники данных
 
-На каждую панель в одном окне можно вывести свой источник, инструмент и таймфрейм:
-
-| Источник | Инструменты | Секундные свечи (`20s` / `30s`) | Кластеры и стакан | Торговля | Настройка |
-|---|---|---|---|---|---|
-| **Binance** | Spot и USD-M Futures | Из тиков + достройка из M1 | Кластеры + стакан 300 уровней | Анализ и реплей | Работает сразу |
-| **Bybit** | Spot и USDT Perpetual | Из тиков + достройка из M1 | Кластеры + стакан | Реальные заявки (ключ в DPAPI) | Опционально API-ключ |
-| **Биржевой API** | CME (напр. `NQ@XCME`) и MOEX | Из тиков + достройка из M1 | Кластеры + уровни глубины | Личный токен (опционально) | Работает сразу |
-| **MetaTrader 5** | До 4 локальных терминалов брокера | Из тиков + достройка из M1 | Уровни в стиле стакана | Полная торговля с графика | Путь к `terminal64.exe` |
-| **MetaTrader 4** | До 4 локальных терминалов брокера | Из потока + M1 | — (в MT4 нет стакана) | Полная торговля с графика | Путь к `terminal.exe` |
+| Источник | Рынки | Секундные ТФ | Кластеры и стакан | Торговля |
+|---|---|---|---|---|
+| **Binance** | Spot и USD-M Futures | `1s`–`30s` из тиков | Кластеры + DOM и хитмап | Анализ, Replay, API-ключи |
+| **Bybit / OKX / Gate / Kraken / Coinbase / MEXC** | Spot и бессрочные фьючерсы | Из тиков / агрегация | Кластеры + стакан | Анализ, Replay, API-ключи |
+| **Finam (CME / COMEX / MOEX)** | `NQ@XCME`, `ES@XCME`, `GC@XCEC`, `6E@XCME`, MOEX | `20s` / `30s` серверные | Кластеры + уровни | Анализ, Replay, токен |
+| **MetaTrader 4 и 5** | До 7 локальных терминалов брокера | Из тиков + M1 | Уровни глубины (MT5) | Прямые заявки и риск-контроль |
+| **Alpaca / Oanda / Polymarket** | Акции США, Форекс, рынки прогнозов | M1+ | Стакан / котировки | Анализ и Replay |
 
 ---
 
-## 🛠 Ключевые возможности
+## 🖥 Посмотреть в браузере без установки
 
-### 📊 Графики и поток ордеров
-- **Независимые панели** — от 1 до 8 графиков в одном окне; каталог инструментов кэшируется на диск для быстрого поиска.
-- **Мгновенный старт на секундных ТФ** — свечи `20s` и `30s` строятся из тиков и сразу достраиваются из минутной истории при открытии.
-- **Полная линейка таймфреймов** — `20s`, `30s`, `1m`, `3m`, `5m`, `15m`, `30m`, `1h`, `4h`, `1D`, а также структурные режимы Renko / Range.
-- **Кластерный объём и стакан** — объём по ценам внутри каждой свечи с автоподбором подписей, сессионные уровни, зоны Tyumex и стакан на 300 уровней.
-- **12 инструментов разметки** — трендовая, луч, горизонталь, вертикаль, прямоугольник, эллипс, треугольник, стрелка, текст, измеритель, выделение и ластик. Разметка привязана к цене и времени.
-- **Встроенные индикаторы** — `SMA`, `EMA`, `RSI`, `MACD`, `Bollinger Bands`, а также **Robot EE** и настройка цветовых палитр.
+Откройте живую витрину **Tyumex Flow 3.1.0**:
+👉 **[https://www.tyumextrading.pro/showcase/](https://www.tyumextrading.pro/showcase/)**
 
-### 🎯 Торговля, риск-контроль и реплей
-- **Сделки прямо с графика** — рыночные и перетаскиваемые отложенные ордера для **MetaTrader 4/5** и **Bybit** (Spot без займов и USDT Perpetual).
-- **Планировщик от стоп-лосса** — задайте стоп на графике (или по экстремуму 3 последних свечей / фиксированным пунктам), и лот пересчитается от процента депозита, суммы в деньгах или фиксированного объёма.
-- **Защита позиций** — SL и TP до отправки заявки, автоперевод в **безубыток**, **Safe Mode**, частичное и полное закрытие с графика.
-- **Серверный дневной лимит убытка** — лимит для реального счёта фиксируется на сервере; сбросить его локально нельзя. Блокировка останавливает только новые входы, закрытие и защита продолжают работать.
-- **Копировщик сделок** — зеркалирование сделок с мастер-счёта на счета-последователи с пересчётом объёма под баланс и риск каждого счёта.
-- **Симулятор реплея** — прогон истории по свечам с биржевым расчётом комиссии, плеча и риска.
-
-### 🔔 Оповещения и Robot EE
-- **Telegram-алерты и звук** — мгновенные уведомления в [@Tyumex_bot](https://t.me/Tyumex_bot) при пересечении ценой уровня или касании зоны Tyumex; звук на компьютере настраивается отдельно.
-- **Robot EE** — откройте **«Индикаторы» → Robot EE**, чтобы видеть потенциальные точки входа на закрытых свечах (все сигналы или по одной виртуальной позиции, со звуковым алертом).
-
-<div align="center">
-
-[![Robot EE — Разбор сделок на Nasdaq и доработка с ИИ](docs/media/robot-ee-card.png)](https://youtu.be/gAj_rxBEuRc)
-
-<sub>🎬 <b>Смотреть на YouTube:</b> разбор сделок на Nasdaq, доработка Robot EE с ИИ и проверка сигналов на истории.</sub>
-
-</div>
+- **Вкладка 1 (`ETH · NQ · BTC`):** `ETHUSDT 1m` (полые свечи + торговый модуль), `NQ@XCME` (`1m` / `30s`), `BTCUSDT 15m` со свёрнутыми индикаторами и кластерами.
+- **Вкладка 2 (`Золото · S&P 500`):** `XAUUSDT 1m`, `GC@XCEC`, `ES@XCME`.
+- **Виртуальный счёт `$10 000`:** честный расчёт лота от стопа (`20` минут на сеанс, до `20` гостей).
 
 ---
 
-## 🌍 Посмотреть без установки
+## 📥 Скачать и проверить
 
-Публичное демо работает прямо в браузере, без скачивания и регистрации:
+Скачайте актуальный установщик из [**Releases → v3.1.0**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) или с сайта [tyumextrading.pro](https://tyumextrading.pro/#download):
 
-👉 **[demo.tyumextrading.pro](https://demo.tyumextrading.pro/)** *(также встроено на главной странице [tyumextrading.pro](https://tyumextrading.pro/))*
+| Файл | Платформа | Размер | SHA-256 |
+|---|---|---|---|
+| `TyumexFlowSetup-3.1.0.exe` | Windows 10 / 11 (x64) | 130.4 МБ | `505e3875e00b64be0823985c50df4e309517136198b8b91627c5f558568ba374` |
 
-- **Три окна на живых данных:** `BTCUSDT 1m` (стакан 300 уровней + кластеры), `XAUUSDT 1m` (торговый модуль) и `NQ@XCME 30s` (биржевой API).
-- **Настоящий риск-планер:** считает лот от риска и выставляет SL/TP на графике (на отправку ордера отвечает «доступно в платной версии» — реальные заявки не уходят).
-- **Условия сеанса:** 20 минут, до 20 посетителей одновременно; место освобождается через 90 секунд после закрытия вкладки.
-
----
-
-## 📦 Скачать и проверить
-
-| Параметр | Значение |
-|---|---|
-| **Версия** | `1.0.262` (Standard Dual) |
-| **Установщик** | `TyumexStandardDualSetup-1.0.262.exe` |
-| **Размер** | `138.2 MB` |
-| **Платформа** | Windows 10 / 11 (64-бит) |
-| **SHA-256** | `9F4CFA7BFD45EE2F83DF7B0007735B5150E29C28217CAAA74C0043553E150C68` |
-
-👉 **[Скачать последний релиз (`v1.0.262-standard-dual`)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)**
-
-Проверьте целостность файла в PowerShell перед запуском:
+Проверка контрольной суммы в PowerShell перед запуском:
 
 ```powershell
-Get-FileHash .\TyumexStandardDualSetup-1.0.262.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-3.1.0.exe -Algorithm SHA256
 ```
-
-Хеш должен точно совпасть с `9F4CFA7BFD45EE2F83DF7B0007735B5150E29C28217CAAA74C0043553E150C68`.
-
-### Быстрая установка
-1. Скачайте `TyumexStandardDualSetup-1.0.262.exe` и сверьте контрольную сумму SHA-256.
-2. Запустите установщик (путь по умолчанию: `%LOCALAPPDATA%\Programs\Tyumex Standard Dual`). Отдельные Python или Node.js не требуются.
-3. Запустите **Tyumex Standard Dual** и активируйте персональный код из [@Tyumex_bot](https://t.me/Tyumex_bot) или [личного кабинета](https://tyumextrading.pro/cabinet.html).
-4. **Криптобиржи и API:** просто выберите источник и тикер в шапке графика — котировки пойдут сразу.
-5. **MetaTrader 4 / 5:** откройте настройки и укажите путь к запущенному и авторизованному `terminal64.exe` (MT5) или `terminal.exe` (MT4).
-
-> В Standard Dual (`v1.0.253+`) встроена проверка подписанных обновлений. Установка новой версии поверх текущей сохраняет все настройки и раскладки.
-
----
-
-## 🔑 Режимы доступа
-
-Терминал открывается и без кода, но загрузка новых котировок и отправка заявок требуют действующего кода доступа (выдаётся на 28 дней через [@Tyumex_bot](https://t.me/Tyumex_bot), либо 7-дневный триал на [tyumextrading.pro](https://tyumextrading.pro/)).
-
-| Режим | Что доступно |
-|---|---|
-| **Полный** | Все графики, кластеры, реплей и торговля на демо-счетах |
-| **Партнёр** | Всё из Полного режима + один привязанный реальный счёт брокера |
-| **Просмотр** | Только минутные графики; торговля и закрытые функции отключены (вкладка Аналитика остаётся доступной) |
-
-> **Гарантия безопасности:** Уже открытые позиции **всегда** можно закрыть и защитить даже при истёкшем коде — ключ никогда не запирает вас в сделке.
-
----
-
-## 🔒 Безопасность и приватность
-
-- **Только `127.0.0.1`:** локальный интерфейс не открывается в локальную сеть и интернет.
-- **Защита от веб-атак:** проверка DNS-rebinding, заголовки `Content-Security-Policy` и CSRF-защита не пускают сторонние сайты к локальному серверу.
-- **Шифрование Windows DPAPI:** ключи API и данные брокера шифруются средствами Windows и привязаны к вашей учётной записи. Ключи Bybit не требуют прав на вывод средств.
-- **Приватность:** логины, номера счетов и локальные пути не покидают ваш компьютер.
-- **Подписанные обновления:** оболочка проверяет RSA-подпись манифеста перед обновлением.
-
-Подробнее о политике безопасности — в [SECURITY.md](SECURITY.md).
 
 ---
 
 ## ❓ Частые вопросы
 
 <details>
-<summary><b>Можно ли попробовать терминал бесплатно?</b></summary>
-Да. Вы можете открыть живое демо в браузере на <a href="https://demo.tyumextrading.pro/">demo.tyumextrading.pro</a> без регистрации или оформить 7-дневный пробный доступ на <a href="https://tyumextrading.pro/">tyumextrading.pro</a>.
+<summary><b>Сколько стоит Tyumex Flow и как работает бесплатный период?</b></summary>
+<p>Сразу после установки доступно 3 дня полного доступа без регистрации. Привязка личного кабинета добавляет ещё 5 дней, а подключение Telegram-бота — ещё 5 дней (итого до 13 дней бесплатно).</p>
 </details>
 
 <details>
-<summary><b>Почему в репозитории нет исходного кода приложения?</b></summary>
-Tyumex Standard Dual — проприетарный коммерческий продукт. В репозитории публикуются проверенные установщики для Windows, контрольные суммы, документация и площадка для обратной связи сообщества.
+<summary><b>Нужен ли MetaTrader для просмотра графиков Binance или CME?</b></summary>
+<p>Нет. Криптобиржи и потоки Finam CME/COMEX/MOEX работают сразу из коробки. MT4/MT5 подключаются только если вы хотите отправлять реальные или демо-заявки своему брокеру прямо с графика.</p>
 </details>
 
 <details>
-<summary><b>Как устроена торговля через MetaTrader 4 / 5?</b></summary>
-Ваш локальный терминал MT4 или MT5 остаётся запущенным и авторизованным на ПК. Логины и пароли брокера остаются внутри MetaTrader, а Tyumex отправляет заявки локально в выбранный слот.
-</details>
-
-<details>
-<summary><b>Что будет, если код доступа истечёт при открытой сделке?</b></summary>
-Вы всегда сможете закрыть, частично закрыть или сопроводить уже открытые позиции. На паузу встают только новые входы и загрузка новых котировок.
-</details>
-
-<details>
-<summary><b>Это сигнальный сервис или торговый робот?</b></summary>
-Нет. Это рабочее место трейдера. Индикатор Robot EE подсвечивает возможные сигналы на закрытых свечах, но все торговые решения и ответственность остаются за вами.
-</details>
-
-<details>
-<summary><b>Есть ли версия для macOS или Linux?</b></summary>
-Нет, десктопный терминал выпускается для Windows 10 и 11 (64-бит). При этом живое демо в браузере и личный кабинет работают с любого устройства.
+<summary><b>Где найти подробную инструкцию?</b></summary>
+<p>Полное руководство пользователя с поиском по главам доступно на странице <a href="https://tyumextrading.pro/docs.html">tyumextrading.pro/docs.html</a>.</p>
 </details>
 
 ---
-
-## 🌐 Официальный сайт и обзоры возможностей
-
-- [Официальный сайт Tyumex Terminal](https://tyumextrading.pro/) · [English version](https://tyumextrading.pro/en.html)
-- [Кластерный объём и футпринт](https://tyumextrading.pro/cluster-volume.html)
-- [Секундные свечи 20s/30s, Renko и Range](https://tyumextrading.pro/second-candles.html)
-- [Торговля в MetaTrader 4 и 5 с графика и контроль риска](https://tyumextrading.pro/metatrader-trading.html)
-- [Парный симулятор реплея истории](https://tyumextrading.pro/replay-simulator.html)
-- [Брокеры-партнёры (Tickmill и RoboForex)](https://tyumextrading.pro/brokers.html)
-
----
-
-## 💬 Сообщество, поддержка и лицензия
-
-- **Обсуждения и идеи:** [GitHub Discussions](https://github.com/Tyumex/tyumex-trading-terminal/discussions) — вопросы по настройке, идеи функций и обмен опытом.
-- **Сообщить об ошибке:** [Создать Issue](https://github.com/Tyumex/tyumex-trading-terminal/issues/new/choose) *(не публикуйте номера счетов, API-ключи и коды доступа)*.
-- **Коды доступа и поддержка:** [@Tyumex_bot](https://t.me/Tyumex_bot) · [tyumextrading.pro](https://tyumextrading.pro/).
-- **Лицензия:** Проприетарное коммерческое ПО. Полный текст условий — в [LICENSE](LICENSE).
 
 <div align="center">
 
-<br>
-
-### ⭐ Если проект полезен для вашей торговли — поддержите репозиторий звездой!
-
-<a href="https://star-history.com/#Tyumex/tyumex-trading-terminal&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Tyumex/tyumex-trading-terminal&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Tyumex/tyumex-trading-terminal&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Tyumex/tyumex-trading-terminal&type=Date" width="640" />
-  </picture>
-</a>
+Если **Tyumex Flow** полезен в вашей торговле, поставьте репозиторию ⭐ **Star** — это помогает развитию проекта!
 
 </div>
