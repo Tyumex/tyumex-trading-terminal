@@ -111,8 +111,8 @@
 Откройте живую витрину **Tyumex Flow 3.1.0**:
 👉 **[https://www.tyumextrading.pro/showcase/](https://www.tyumextrading.pro/showcase/)**
 
-- **Вкладка 1 (`ETH · NQ · BTC`):** `ETHUSDT 1m` (полые свечи + торговый модуль), `NQ@XCME` (`1m` / `30s`), `BTCUSDT 15m` со свёрнутыми индикаторами и кластерами.
-- **Вкладка 2 (`Золото · S&P 500`):** `XAUUSDT 1m`, `GC@XCEC`, `ES@XCME`.
+- **Рабочее пространство (`ETH · NQ · BTC`):** `ETHUSDT 1m` (полые свечи + торговый модуль), `NQ@XCME` (`1m` / `30s`), `BTCUSDT 15m` со свёрнутыми индикаторами и кластерами.
+- **8 доступных инструментов:** `ETHUSDT`, `BTCUSDT`, `XAUUSDT`, `QQQUSDT` (Binance Futures) и `NQ@XCME`, `ES@XCME`, `GC@XCEC`, `6E@XCME` (Finam CME/COMEX).
 - **Виртуальный счёт `$10 000`:** честный расчёт лота от стопа (`20` минут на сеанс, до `20` гостей).
 
 ---

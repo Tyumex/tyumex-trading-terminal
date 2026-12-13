@@ -111,8 +111,8 @@
 Launch the live web showcase powered by **Tyumex Flow 3.1.0**:
 👉 **[https://www.tyumextrading.pro/showcase/](https://www.tyumextrading.pro/showcase/)**
 
-- **Tab 1 (`ETH · NQ · BTC`):** `ETHUSDT 1m` (hollow candles + floating trade pill), `NQ@XCME` (`1m` / `30s`), `BTCUSDT 15m` — all with live clusters and collapsed indicator legends.
-- **Tab 2 (`Gold · S&P 500`):** `XAUUSDT 1m`, `GC@XCEC`, `ES@XCME`.
+- **Workspace (`ETH · NQ · BTC`):** `ETHUSDT 1m` (hollow candles + floating trade pill), `NQ@XCME` (`1m` / `30s`), `BTCUSDT 15m` — all with live clusters and collapsed indicator legends.
+- **8 Whitelisted Instruments:** `ETHUSDT`, `BTCUSDT`, `XAUUSDT`, `QQQUSDT` (Binance Futures) and `NQ@XCME`, `ES@XCME`, `GC@XCEC`, `6E@XCME` (Finam CME/COMEX).
 - **Virtual `$10,000` Account:** Test stop-loss lot calculation honestly (`20 min` per guest, `20` concurrent slots).
 
 ---
