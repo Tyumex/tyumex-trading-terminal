@@ -4,6 +4,20 @@ All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are d
 
 ---
 
+## [v3.1.2] — 2026-12-14
+
+### Highlights
+- **1-Click Scalping & Breakeven (`BU`):** Instant market BUY/SELL, close, and order cancellation without confirmation popups; one-click **Breakeven** button on the trade pill; persistent MT5 Safe/Partial exit management with draggable SL/TP/Safe lines.
+- **Session Cluster Cache & Preserved Zoom:** Intra-bar cluster volume survives symbol and timeframe switches during the session, and chart `barSpacing` zoom is preserved across timeframe changes.
+- **MT5 History Sync & Crosshair Fix:** Eliminated MT5 `1m` cold-sync candle gaps via live-tick staleness checks and gap-aware cache invalidation; synchronized crosshair timestamps with the X-axis timezone across Finam and MT5; fixed MT5 session deals & local-date Trade Journal filtering.
+- **Crypto Feeds & Performance:** Multi-batch `30s` candles on Binance Futures, live cluster fallback on OKX/Gate.io, prioritized Bybit symbol catalog, DuckDB memory limits, and faster chunked MT5 footprint loading.
+
+### Installer
+- `TyumexFlowSetup-3.1.2.exe` (Windows 10/11 x64, 129.8 MB)
+- SHA-256: `484259bae07481a80648c5d826333b1f34fe452ada8f6e9eb9ab138901b99402`
+
+---
+
 ## [v3.1.0] — 2026-12-13
 
 ### Highlights
