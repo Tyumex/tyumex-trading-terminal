@@ -4,6 +4,18 @@ All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are d
 
 ---
 
+## [v3.8.1] — 2026-12-16
+
+- Test five EE systems on MT5 ticks or three exchange setups on volume profiles. Each signal sets its own stop, target and holding period.
+- Recalculate a fully covered backtest with a different deposit or risk without loading ticks again.
+- Use markers, backtests, paper trading and MT5 demo accounts outside Viewer mode. Live robot entries require separate permission and a linked partner account.
+
+### Installer
+- `TyumexFlowSetup-3.8.1.exe` (Windows 10/11 x64, 134.6 MiB)
+- SHA-256 `23e3a6c74bfe9e3966be5139e47304b253cbb2aaf6131b1512b2bf788561ee1d`
+
+---
+
 ## [v3.1.2] — 2026-12-14
 
 ### Highlights
