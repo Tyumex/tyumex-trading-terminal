@@ -1,8 +1,8 @@
-# Contributing to Tyumex Standard Dual
+# Contributing to Tyumex Flow
 
-Thank you for your interest in **Tyumex Standard Dual**!
+Thank you for your interest in **Tyumex Flow**!
 
-Please note that Tyumex Standard Dual is **proprietary commercial software** (see [LICENSE](LICENSE)). This repository hosts the official Windows installer releases, documentation, and community issue/discussion tracker — the application source code itself is not open source.
+Please note that Tyumex Flow is **proprietary commercial software** (see [LICENSE](LICENSE)). This repository hosts the official Windows installer releases, documentation, and community issue/discussion tracker — the application source code itself is not open source.
 
 ## How You Can Contribute
 

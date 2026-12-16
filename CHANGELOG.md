@@ -4,6 +4,20 @@ All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are d
 
 ---
 
+## [v3.9.3] — 2026-12-16
+
+- Keep the selected history account across tabs for the session. Show one trade on the chart, including partial exits, then restore the previous marker settings.
+- Zoom smoothly with the wheel. Hold Ctrl to keep the point under the pointer in place.
+- Hover over a country flag to read upcoming news. Vertical lines have a separate switch.
+- Open indicator details directly. RM Multi now marks combinations of at least two signals on a closed candle.
+- [User guide (Russian)](https://www.tyumextrading.pro/docs.html) · [PDF](https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.3/TyumexFlowGuide.pdf)
+
+**Windows 10/11 x64** · TyumexFlowSetup-3.9.3.exe · 139.5 MiB
+
+SHA-256 8732975e89bfaa93fa091fbfe0e818b10ea3f9b25a4f9605aa8e15f8646f3d43
+
+---
+
 ## [v3.8.1] — 2026-12-16
 
 - Test five EE systems on MT5 ticks or three exchange setups on volume profiles. Each signal sets its own stop, target and holding period.

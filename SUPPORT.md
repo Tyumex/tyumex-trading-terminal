@@ -1,13 +1,13 @@
 # Support & Community / Поддержка и сообщество
 
-Need help with **Tyumex Standard Dual**? Choose the right channel below:
+Need help with **Tyumex Flow**? Choose the right channel below:
 
 | Channel | Best for | Link |
 |---|---|---|
 | **GitHub Discussions** | Questions, chart setups, feature ideas, community tips | [Open Discussions](https://github.com/Tyumex/tyumex-trading-terminal/discussions) |
 | **GitHub Issues** | Reproducible bugs and structured feature requests | [Open an Issue](https://github.com/Tyumex/tyumex-trading-terminal/issues/new/choose) |
 | **Telegram Bot** | Access codes, license activation, partner accounts, direct support | [@Tyumex_bot](https://t.me/Tyumex_bot) |
-| **Live Browser Demo** | Testing live charts without installing on Windows | [demo.tyumextrading.pro](https://demo.tyumextrading.pro/) |
+| **Live Browser Demo** | Testing live charts without installing on Windows | [Tyumex Flow](https://www.tyumextrading.pro/showcase/) |
 | **Official Website** | Client cabinet, partner brokers, guides, downloads | [tyumextrading.pro](https://tyumextrading.pro/) |
 
 ## Before Opening an Issue

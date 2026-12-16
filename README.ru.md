@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-ru-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-ru-light.png">
-  <img alt="Tyumex Flow 3.8.1 — Торговый order-flow терминал для Windows" src="docs/media/hero-banner-ru-dark.png" width="100%">
+  <img alt="Tyumex Flow 3.9.3 — Торговый order-flow терминал для Windows" src="docs/media/hero-banner-ru-dark.png" width="100%">
 </picture>
 
 <br>
@@ -13,7 +13,7 @@
 <br>
 
 [![Живое демо](https://img.shields.io/badge/Живое_демо-Открыть_в_браузере-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
-[![Скачать v3.8.1](https://img.shields.io/badge/Скачать-v3.8.1_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Скачать v3.9.3](https://img.shields.io/badge/Скачать-v3.9.3_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Сайт](https://img.shields.io/badge/Сайт-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
 [![Документация](https://img.shields.io/badge/Руководство-Flow_Docs-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
@@ -30,9 +30,9 @@
 
 <br>
 
-[![Tyumex Flow 3.8.1 в работе на живых данных](docs/demo-live.gif)](https://www.tyumextrading.pro/showcase/)
+[![Tyumex Flow в работе на живых данных](docs/demo-live.gif)](https://www.tyumextrading.pro/showcase/)
 
-<sub>Реальная запись новой витрины Tyumex Flow 3.1.0: потоки ETHUSDT 1m, Finam CME NQ@XCME 30s и BTCUSDT 15m с кластерами и зонами Tyumex Zone. Нажмите на превью, чтобы открыть витрину в браузере.</sub>
+<sub>Запись витрины Tyumex Flow: потоки ETHUSDT 1m, Finam CME NQ@XCME 30s и BTCUSDT 15m с кластерами и зонами Tyumex Zone. Нажмите на превью, чтобы открыть витрину в браузере.</sub>
 
 </div>
 
@@ -44,12 +44,13 @@
 
 ## ⚡ Почему трейдеры выбирают Tyumex Flow
 
-**Tyumex Flow 3.8.1** — быстрое нативное приложение для Windows 10/11 x64 без тормозов браузера и без передачи ваших API-ключей в облако:
+**Tyumex Flow 3.9.3** — торговый терминал для Windows 10 и 11 (x64).
 
+- **[История сделок](https://www.tyumextrading.pro/docs.html#chap-17)** — выбранный счёт сохраняется между вкладками до конца сеанса. Кнопка в строке сделки переводит график к входу и показывает все выходы, включая частичные. Повторное нажатие возвращает обычный вид.
 - **15+ бирж + до 7 терминалов MT4/MT5** — Binance Spot/Futures, Bybit, OKX, Kraken, Coinbase, Gate.io, MEXC, Finam (CME / COMEX / MOEX), Alpaca, Oanda, Polymarket и до 7 локальных счетов MetaTrader 4/5 в одном окне.
 - **Мгновенные секундные свечи (`1s`–`30s`) и кластеры** — тиковые бары, футпринт с POC, дисбалансами, аномалиями и выделением супермаксимумов (`bodySuperMaximum`).
 - **Авторские индикаторы Tyumex** — **Tyumex Zone (`ZZ/zz`)**, **Кластерный объём**, **Молот** и **Импульсная свеча** со свёрнутой легендой и быстрыми настройками.
-- **Авто-стоп по 4 свечам и вход в 1 клик** — плавающая панель (`BUY / SELL / Линии / Закр. / БУ`) открывает и закрывает сделки без подтверждений, переводит позицию в безубыток в 1 клик, ставит SL за 4 свечи и поддерживает **Safe Mode** / частичный выход.
+- **Торговый модуль** — настройте подтверждение заявок, автостоп по четырём свечам и частичный выход. Линии SL и TP можно двигать на графике.
 - **[Роботы EE и стратегии](https://www.tyumextrading.pro/docs.html#chap-19)** — пять систем MT5 и три биржевых сценария. Проверяйте сигналы на истории, бумажном или демосчёте. В режиме просмотра роботы недоступны. Для реальной автоторговли нужны отдельное разрешение и привязанный партнёрский счёт MT5.
 - **Симулятор Replay, журнал сделок и Pine Script v6** — отработка сделок по истории, учёт всех операций с кривой капитала и тепловой картой сессий, плюс локальный редактор Pine v5/v6.
 - **До 13 дней бесплатно** — 3 дня сразу без регистрации + 5 дней за привязку кабинета + 5 дней за Telegram (`@Tyumex_bot`).
@@ -59,7 +60,7 @@
 ## 🎯 Новый авторский индикатор: Tyumex Zone
 
 <div align="center">
-  <img src="docs/media/feature-tyumex-zone.png" alt="Tyumex Zone, Кластерный объём, Молот и Импульс в Tyumex Flow 3.1" width="100%">
+  <img src="docs/media/feature-tyumex-zone.png" alt="Tyumex Zone, Кластерный объём, Молот и Импульс в Tyumex Flow" width="100%">
 </div>
 
 - **Старшие и младшие зоны (`ZZ` / `zz`)** — автоматическое построение зон ликвидности с градиентом тени и снятием при пробое.
@@ -109,7 +110,7 @@
 
 ## 🖥 Посмотреть в браузере без установки
 
-Откройте живую витрину **Tyumex Flow 3.1.0**:
+Откройте живую витрину **Tyumex Flow**:
 👉 **[https://www.tyumextrading.pro/showcase/](https://www.tyumextrading.pro/showcase/)**
 
 - **Рабочее пространство (`ETH · NQ · BTC`):** `ETHUSDT 1m` (полые свечи + торговый модуль), `NQ@XCME` (`1m` / `30s`), `BTCUSDT 15m` со свёрнутыми индикаторами и кластерами.
@@ -120,16 +121,16 @@
 
 ## 📥 Скачать и проверить
 
-Скачайте актуальный установщик из [**Releases → v3.8.1**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) или с сайта [tyumextrading.pro](https://tyumextrading.pro/#download):
+Скачайте актуальный установщик из [**Releases → v3.9.3**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) или с сайта [tyumextrading.pro](https://tyumextrading.pro/#download):
 
 | Файл | Платформа | Размер | SHA-256 |
 |---|---|---|---|
-| `TyumexFlowSetup-3.8.1.exe` | Windows 10 / 11 (x64) | 134,6 МиБ | `23e3a6c74bfe9e3966be5139e47304b253cbb2aaf6131b1512b2bf788561ee1d` |
+| `TyumexFlowSetup-3.9.3.exe` | Windows 10 / 11 (x64) | 139,5 МиБ | `8732975e89bfaa93fa091fbfe0e818b10ea3f9b25a4f9605aa8e15f8646f3d43` |
 
 Проверка контрольной суммы в PowerShell перед запуском:
 
 ```powershell
-Get-FileHash .\TyumexFlowSetup-3.8.1.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-3.9.3.exe -Algorithm SHA256
 ```
 
 ---
@@ -148,7 +149,7 @@ Get-FileHash .\TyumexFlowSetup-3.8.1.exe -Algorithm SHA256
 
 <details>
 <summary><b>Где найти подробную инструкцию?</b></summary>
-<p>Полное руководство пользователя с поиском по главам доступно на странице <a href="https://tyumextrading.pro/docs.html">tyumextrading.pro/docs.html</a>.</p>
+<p><a href="https://www.tyumextrading.pro/docs.html">Руководство с поиском по 19 главам</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.3/TyumexFlowGuide.pdf">PDF 3.9.3 (RU)</a></p>
 </details>
 
 ---

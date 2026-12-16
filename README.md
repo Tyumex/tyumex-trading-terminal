@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.png">
-  <img alt="Tyumex Flow 3.8.1 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
+  <img alt="Tyumex Flow 3.9.3 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
 </picture>
 
 <br>
@@ -13,7 +13,7 @@
 <br>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_in_Browser-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
-[![Download v3.8.1](https://img.shields.io/badge/Download-v3.8.1_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Download v3.9.3](https://img.shields.io/badge/Download-v3.9.3_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Website](https://img.shields.io/badge/Website-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
 [![Docs](https://img.shields.io/badge/Docs-Flow_Guide-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
@@ -30,7 +30,7 @@
 
 <br>
 
-[![Tyumex Flow 3.8.1 running on live market data](docs/demo-live.gif)](https://www.tyumextrading.pro/showcase/)
+[![Tyumex Flow running on live market data](docs/demo-live.gif)](https://www.tyumextrading.pro/showcase/)
 
 <sub>Recorded directly from the live public showcase, not a mockup: real-time ETHUSDT 1m, Finam CME NQ@XCME 30s, and BTCUSDT 15m streams with intra-bar clusters and Tyumex Zones. Click the preview to open the live browser showcase.</sub>
 
@@ -44,12 +44,13 @@
 
 ## ⚡ Why Traders Star Tyumex Flow
 
-**Tyumex Flow 3.8.1** is built in native desktop architecture for Windows 10/11 x64 — no browser tabs lag, no cloud custody of your keys, and instant multi-venue order flow:
+**Tyumex Flow 3.9.3** is a trading terminal for Windows 10 and 11 (x64).
 
+- **[Trade history](https://www.tyumextrading.pro/docs.html#chap-17)** keeps your account across tabs for the session. Jump to one trade to see its entry and partial exits. Click again to restore your usual chart markers.
 - **15+ Exchanges + Up to 7 MT4/MT5 Terminals** — Mix Binance Spot/Futures, Bybit, OKX, Kraken, Coinbase, Gate.io, MEXC, Finam (CME / COMEX / MOEX), Alpaca, Oanda, Polymarket, and up to 7 local MetaTrader 4/5 accounts in one window.
 - **Instant Second Charts (`1s`–`30s`) & Cluster Volume** — Tick-built second candles and intra-bar footprint clusters with POC, imbalance highlights, anomaly detection, and `bodySuperMaximum` markers.
 - **Proprietary Author Indicators** — **Tyumex Zone (`ZZ/zz`)**, **Cluster Volume**, **Hammer**, and **Impulse** candles tuned for structural liquidity and session reactions.
-- **4-Candle Auto-Stop & 1-Click Execution:** Floating chart trade pill (`BUY / SELL / Lines / Close / BU`) places instant market orders, moves stops to breakeven in one click, sets SL behind the last 4 candles, and supports **Safe Mode** / partial exit.
+- **Chart trading** supports order confirmations, a four-candle auto-stop, partial exits and draggable SL and TP lines.
 - **[EE robots and strategies](https://www.tyumextrading.pro/docs.html#chap-19)** — five MT5 systems and three exchange setups with historical testing, paper trading and demo execution. Robots are unavailable in Viewer mode. Live automation requires separate approval and a linked partner MT5 account.
 - **Replay Simulator, Trade Journal & Pine Script v6** — Rehearse setups bar-by-bar, log every execution with equity curve & session heatmap, and run custom Pine v5/v6 indicators locally.
 - **Up to 13 Days Free** — 3 days out of the box without registration + 5 days for linking your web cabinet + 5 days for Telegram (`@Tyumex_bot`).
@@ -59,7 +60,7 @@
 ## 🎯 New Author Indicator: Tyumex Zone
 
 <div align="center">
-  <img src="docs/media/feature-tyumex-zone.png" alt="Tyumex Zone, Cluster Volume, Hammer and Impulse in Tyumex Flow 3.1" width="100%">
+  <img src="docs/media/feature-tyumex-zone.png" alt="Tyumex Zone, Cluster Volume, Hammer and Impulse in Tyumex Flow" width="100%">
 </div>
 
 - **Higher & Lower Tier Zones (`ZZ` / `zz`)** — Highlights untested structural supply/demand zones with wick-gradient fills and automatic invalidation on break.
@@ -109,7 +110,7 @@
 
 ## 🖥 Try It Live in Your Browser
 
-Launch the live web showcase powered by **Tyumex Flow 3.1.0**:
+Launch the live web showcase powered by **Tyumex Flow**:
 👉 **[https://www.tyumextrading.pro/showcase/](https://www.tyumextrading.pro/showcase/)**
 
 - **Workspace (`ETH · NQ · BTC`):** `ETHUSDT 1m` (hollow candles + floating trade pill), `NQ@XCME` (`1m` / `30s`), `BTCUSDT 15m` — all with live clusters and collapsed indicator legends.
@@ -120,16 +121,16 @@ Launch the live web showcase powered by **Tyumex Flow 3.1.0**:
 
 ## 📥 Download &amp; Verify
 
-Download the latest Windows installer from [**Releases → v3.8.1**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
+Download the latest Windows installer from [**Releases → v3.9.3**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
 
 | File | Platform | Size | SHA-256 |
 |---|---|---|---|
-| `TyumexFlowSetup-3.8.1.exe` | Windows 10 / 11 (x64) | 134.6 MiB | `23e3a6c74bfe9e3966be5139e47304b253cbb2aaf6131b1512b2bf788561ee1d` |
+| `TyumexFlowSetup-3.9.3.exe` | Windows 10 / 11 (x64) | 139.5 MiB | `8732975e89bfaa93fa091fbfe0e818b10ea3f9b25a4f9605aa8e15f8646f3d43` |
 
 Verify integrity in PowerShell before installing:
 
 ```powershell
-Get-FileHash .\TyumexFlowSetup-3.8.1.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-3.9.3.exe -Algorithm SHA256
 ```
 
 ---
@@ -156,7 +157,7 @@ Get-FileHash .\TyumexFlowSetup-3.8.1.exe -Algorithm SHA256
 
 <details>
 <summary><b>Where is the full documentation?</b></summary>
-<p>Interactive documentation and searchable guides are available at <a href="https://tyumextrading.pro/docs.html">tyumextrading.pro/docs.html</a>.</p>
+<p><a href="https://www.tyumextrading.pro/docs.html">Search the 19 chapters of the user guide</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.3/TyumexFlowGuide.pdf">PDF 3.9.3 (RU)</a></p>
 </details>
 
 ---
