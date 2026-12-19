@@ -3,17 +3,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.png">
-  <img alt="Tyumex Flow 3.9.3 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
+  <img alt="Tyumex Flow 3.9.11 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
 </picture>
 
 <br>
 
-**Native Windows order-flow terminal — proprietary Tyumex Zones, intra-bar cluster volume, 20s/30s tick candles, 4-candle auto-stop, bar replay, trade journal, Pine Script v6 Studio, 15+ exchanges & up to 7 MT4/MT5 terminals.**
+**Native Windows order-flow terminal — proprietary Tyumex Zones, intra-bar cluster volume, 20s/30s tick candles, 4-candle auto-stop, bar replay, trade journal, Pine Script v5/v6, 15+ exchanges & up to 7 MT4/MT5 terminals.**
 
 <br>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_in_Browser-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
-[![Download v3.9.3](https://img.shields.io/badge/Download-v3.9.3_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Download v3.9.11](https://img.shields.io/badge/Download-v3.9.11_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Website](https://img.shields.io/badge/Website-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
 [![Docs](https://img.shields.io/badge/Docs-Flow_Guide-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
@@ -44,7 +44,7 @@
 
 ## ⚡ Why Traders Star Tyumex Flow
 
-**Tyumex Flow 3.9.3** is a trading terminal for Windows 10 and 11 (x64).
+**Tyumex Flow 3.9.11** is a trading terminal for Windows 10 and 11 (x64).
 
 - **[Trade history](https://www.tyumextrading.pro/docs.html#chap-17)** keeps your account across tabs for the session. Jump to one trade to see its entry and partial exits. Click again to restore your usual chart markers.
 - **15+ Exchanges + Up to 7 MT4/MT5 Terminals** — Mix Binance Spot/Futures, Bybit, OKX, Kraken, Coinbase, Gate.io, MEXC, Finam (CME / COMEX / MOEX), Alpaca, Oanda, Polymarket, and up to 7 local MetaTrader 4/5 accounts in one window.
@@ -52,7 +52,8 @@
 - **Proprietary Author Indicators** — **Tyumex Zone (`ZZ/zz`)**, **Cluster Volume**, **Hammer**, and **Impulse** candles tuned for structural liquidity and session reactions.
 - **Chart trading** supports order confirmations, a four-candle auto-stop, partial exits and draggable SL and TP lines.
 - **[EE robots and strategies](https://www.tyumextrading.pro/docs.html#chap-19)** — five MT5 systems and three exchange setups with historical testing, paper trading and demo execution. Robots are unavailable in Viewer mode. Live automation requires separate approval and a linked partner MT5 account.
-- **Replay Simulator, Trade Journal & Pine Script v6** — Rehearse setups bar-by-bar, log every execution with equity curve & session heatmap, and run custom Pine v5/v6 indicators locally.
+- **[Pine Script v5/v6](https://www.tyumextrading.pro/guide-indicators.html#chap-12)** — add an indicator from the Indicators menu or import a strategy in Strategies. Review simulated fills and drawdown at candle close. Flow supports a subset of Pine.
+- **Replay Simulator & Trade Journal** — Rehearse setups bar-by-bar and log every execution with equity curve & session heatmap.
 - **Up to 13 Days Free** — 3 days out of the box without registration + 5 days for linking your web cabinet + 5 days for Telegram (`@Tyumex_bot`).
 
 ---
@@ -121,16 +122,16 @@ Launch the live web showcase powered by **Tyumex Flow**:
 
 ## 📥 Download &amp; Verify
 
-Download the latest Windows installer from [**Releases → v3.9.3**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
+Download the latest Windows installer from [**Releases → v3.9.11**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
 
 | File | Platform | Size | SHA-256 |
 |---|---|---|---|
-| `TyumexFlowSetup-3.9.3.exe` | Windows 10 / 11 (x64) | 139.5 MiB | `8732975e89bfaa93fa091fbfe0e818b10ea3f9b25a4f9605aa8e15f8646f3d43` |
+| `TyumexFlowSetup-3.9.11.exe` | Windows 10 / 11 (x64) | 140.1 MiB | `7fabac1f651541fc57ce7ab67824938ac1a92558eeedefa6391662a497e17d9c` |
 
 Verify integrity in PowerShell before installing:
 
 ```powershell
-Get-FileHash .\TyumexFlowSetup-3.9.3.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-3.9.11.exe -Algorithm SHA256
 ```
 
 ---
@@ -157,7 +158,7 @@ Get-FileHash .\TyumexFlowSetup-3.9.3.exe -Algorithm SHA256
 
 <details>
 <summary><b>Where is the full documentation?</b></summary>
-<p><a href="https://www.tyumextrading.pro/docs.html">Search the 19 chapters of the user guide</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.3/TyumexFlowGuide.pdf">PDF 3.9.3 (RU)</a></p>
+<p><a href="https://www.tyumextrading.pro/docs.html">Search the 19 chapters of the user guide</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.11/TyumexFlowGuide.pdf">PDF 3.9.11 (RU)</a></p>
 </details>
 
 ---

@@ -4,6 +4,19 @@ All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are d
 
 ---
 
+## [v3.9.11] — 2026-12-19
+
+- Render Pine boxes, lines, labels and markers across loaded chart history. Adjust inputs in the legend and jump to the latest drawing.
+- Import Pine strategies, inspect simulated trades and review drawdown at candle close. No broker orders are submitted.
+- Show saved scripts immediately, flag duplicate code and display script diagnostics. Reuse repeated calculations.
+- [Pine guide (Russian)](https://www.tyumextrading.pro/guide-indicators.html#chap-12) · [PDF](https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.11/TyumexFlowGuide.pdf)
+
+**Windows 10/11 x64** · TyumexFlowSetup-3.9.11.exe · 140.1 MiB
+
+SHA-256 7fabac1f651541fc57ce7ab67824938ac1a92558eeedefa6391662a497e17d9c
+
+---
+
 ## [v3.9.3] — 2026-12-16
 
 - Keep the selected history account across tabs for the session. Show one trade on the chart, including partial exits, then restore the previous marker settings.
