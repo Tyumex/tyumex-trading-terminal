@@ -4,6 +4,18 @@ All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are d
 
 ---
 
+## [v3.9.13] — 2026-12-19
+
+- Filter Tyumex Zone by strength and choose separate buy and sell colors for each group.
+- Update the chart without recalculating history. Only visible zones trigger touch alerts. EE trading rules are unchanged.
+- [Zone settings (Russian)](https://www.tyumextrading.pro/guide-indicators.html#chap-10) · [PDF](https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.13/TyumexFlowGuide.pdf)
+
+**Windows 10/11 x64** · TyumexFlowSetup-3.9.13.exe · 140.1 MiB
+
+SHA-256 5bbc2bbaf1be472f41c6e7849f19c9eb61d122d03b4b3f192c801461d9eaef8f
+
+---
+
 ## [v3.9.11] — 2026-12-19
 
 - Render Pine boxes, lines, labels and markers across loaded chart history. Adjust inputs in the legend and jump to the latest drawing.

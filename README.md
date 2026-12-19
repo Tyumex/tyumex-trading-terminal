@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.png">
-  <img alt="Tyumex Flow 3.9.11 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
+  <img alt="Tyumex Flow 3.9.13 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
 </picture>
 
 <br>
@@ -13,7 +13,7 @@
 <br>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_in_Browser-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
-[![Download v3.9.11](https://img.shields.io/badge/Download-v3.9.11_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Download v3.9.13](https://img.shields.io/badge/Download-v3.9.13_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Website](https://img.shields.io/badge/Website-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
 [![Docs](https://img.shields.io/badge/Docs-Flow_Guide-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
@@ -44,7 +44,7 @@
 
 ## ⚡ Why Traders Star Tyumex Flow
 
-**Tyumex Flow 3.9.11** is a trading terminal for Windows 10 and 11 (x64).
+**Tyumex Flow 3.9.13** is a trading terminal for Windows 10 and 11 (x64).
 
 - **[Trade history](https://www.tyumextrading.pro/docs.html#chap-17)** keeps your account across tabs for the session. Jump to one trade to see its entry and partial exits. Click again to restore your usual chart markers.
 - **15+ Exchanges + Up to 7 MT4/MT5 Terminals** — Mix Binance Spot/Futures, Bybit, OKX, Kraken, Coinbase, Gate.io, MEXC, Finam (CME / COMEX / MOEX), Alpaca, Oanda, Polymarket, and up to 7 local MetaTrader 4/5 accounts in one window.
@@ -65,8 +65,9 @@
 </div>
 
 - **Higher & Lower Tier Zones (`ZZ` / `zz`)** — Highlights untested structural supply/demand zones with wick-gradient fills and automatic invalidation on break.
+- **[Zone strength](https://www.tyumextrading.pro/guide-indicators.html#chap-10)** — show any combination of strong (`+`), normal (no sign) and weak (`−`) zones. Set buy and sell colors independently for each group.
 - **Session & Previous-Day Liquidity** — Plots **Asia**, **Europe**, **America**, and **Pacific** session highs/lows alongside previous-day `MAX / MIN` levels.
-- **Built-in Reaction Alerts** — Pair with desktop sound alerts or Telegram notifications when price touches an active zone.
+- **Touch alerts** only apply to visible zones. The filter leaves EE trading rules unchanged.
 
 ---
 
@@ -122,16 +123,16 @@ Launch the live web showcase powered by **Tyumex Flow**:
 
 ## 📥 Download &amp; Verify
 
-Download the latest Windows installer from [**Releases → v3.9.11**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
+Download the latest Windows installer from [**Releases → v3.9.13**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
 
 | File | Platform | Size | SHA-256 |
 |---|---|---|---|
-| `TyumexFlowSetup-3.9.11.exe` | Windows 10 / 11 (x64) | 140.1 MiB | `7fabac1f651541fc57ce7ab67824938ac1a92558eeedefa6391662a497e17d9c` |
+| `TyumexFlowSetup-3.9.13.exe` | Windows 10 / 11 (x64) | 140.1 MiB | `5bbc2bbaf1be472f41c6e7849f19c9eb61d122d03b4b3f192c801461d9eaef8f` |
 
 Verify integrity in PowerShell before installing:
 
 ```powershell
-Get-FileHash .\TyumexFlowSetup-3.9.11.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-3.9.13.exe -Algorithm SHA256
 ```
 
 ---
@@ -158,7 +159,7 @@ Get-FileHash .\TyumexFlowSetup-3.9.11.exe -Algorithm SHA256
 
 <details>
 <summary><b>Where is the full documentation?</b></summary>
-<p><a href="https://www.tyumextrading.pro/docs.html">Search the 19 chapters of the user guide</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.11/TyumexFlowGuide.pdf">PDF 3.9.11 (RU)</a></p>
+<p><a href="https://www.tyumextrading.pro/docs.html">Search the 19 chapters of the user guide</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.13/TyumexFlowGuide.pdf">PDF 3.9.13 (RU)</a></p>
 </details>
 
 ---
