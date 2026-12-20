@@ -4,6 +4,15 @@ All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are d
 
 ---
 
+## [v3.9.18] — 2026-12-20
+
+- Select a line or ray and click the bell to set a crossing alert. The alert follows the drawing when you move it.
+- Pin favorite intervals to the toolbar, edit drawings on the chart and undo deletions.
+- Replay updates clusters on the current candle. Paper account history is kept for 30 days.
+- [Line alerts (Russian)](https://www.tyumextrading.pro/guide-risk.html#chap-15) · [PDF](https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.18/TyumexFlowGuide.pdf#page=11)
+
+**Windows 10/11 x64** · TyumexFlowSetup-3.9.18.exe · 140.2 MiB
+
 ## [v3.9.13] — 2026-12-19
 
 - Filter Tyumex Zone by strength and choose separate buy and sell colors for each group.

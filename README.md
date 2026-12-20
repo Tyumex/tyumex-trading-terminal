@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.png">
-  <img alt="Tyumex Flow 3.9.13 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
+  <img alt="Tyumex Flow 3.9.18 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
 </picture>
 
 <br>
@@ -13,7 +13,7 @@
 <br>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_in_Browser-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
-[![Download v3.9.13](https://img.shields.io/badge/Download-v3.9.13_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Download v3.9.18](https://img.shields.io/badge/Download-v3.9.18_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Website](https://img.shields.io/badge/Website-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
 [![Docs](https://img.shields.io/badge/Docs-Flow_Guide-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
@@ -44,8 +44,9 @@
 
 ## ⚡ Why Traders Star Tyumex Flow
 
-**Tyumex Flow 3.9.13** is a trading terminal for Windows 10 and 11 (x64).
+**Tyumex Flow 3.9.18** is a trading terminal for Windows 10 and 11 (x64).
 
+- **[Line alerts](https://www.tyumextrading.pro/guide-risk.html#chap-15)** — select a line or ray, click the bell and choose a crossing direction. The alert follows the drawing when you move it.
 - **[Trade history](https://www.tyumextrading.pro/docs.html#chap-17)** keeps your account across tabs for the session. Jump to one trade to see its entry and partial exits. Click again to restore your usual chart markers.
 - **15+ Exchanges + Up to 7 MT4/MT5 Terminals** — Mix Binance Spot/Futures, Bybit, OKX, Kraken, Coinbase, Gate.io, MEXC, Finam (CME / COMEX / MOEX), Alpaca, Oanda, Polymarket, and up to 7 local MetaTrader 4/5 accounts in one window.
 - **Instant Second Charts (`1s`–`30s`) & Cluster Volume** — Tick-built second candles and intra-bar footprint clusters with POC, imbalance highlights, anomaly detection, and `bodySuperMaximum` markers.
@@ -123,16 +124,16 @@ Launch the live web showcase powered by **Tyumex Flow**:
 
 ## 📥 Download &amp; Verify
 
-Download the latest Windows installer from [**Releases → v3.9.13**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
+Download the latest Windows installer from [**Releases → v3.9.18**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
 
 | File | Platform | Size | SHA-256 |
 |---|---|---|---|
-| `TyumexFlowSetup-3.9.13.exe` | Windows 10 / 11 (x64) | 140.1 MiB | `5bbc2bbaf1be472f41c6e7849f19c9eb61d122d03b4b3f192c801461d9eaef8f` |
+| `TyumexFlowSetup-3.9.18.exe` | Windows 10 / 11 (x64) | 140.2 MiB | `a71474c9d7e904683a83e56dc742e471fbca0c851ba4e9423199767f20815037` |
 
 Verify integrity in PowerShell before installing:
 
 ```powershell
-Get-FileHash .\TyumexFlowSetup-3.9.13.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-3.9.18.exe -Algorithm SHA256
 ```
 
 ---
@@ -159,7 +160,7 @@ Get-FileHash .\TyumexFlowSetup-3.9.13.exe -Algorithm SHA256
 
 <details>
 <summary><b>Where is the full documentation?</b></summary>
-<p><a href="https://www.tyumextrading.pro/docs.html">Search the 19 chapters of the user guide</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.13/TyumexFlowGuide.pdf">PDF 3.9.13 (RU)</a></p>
+<p><a href="https://www.tyumextrading.pro/docs.html">Search the 19 chapters of the user guide</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.18/TyumexFlowGuide.pdf">PDF 3.9.18 (RU)</a></p>
 </details>
 
 ---

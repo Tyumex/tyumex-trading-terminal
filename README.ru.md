@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-ru-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-ru-light.png">
-  <img alt="Tyumex Flow 3.9.13 — Торговый order-flow терминал для Windows" src="docs/media/hero-banner-ru-dark.png" width="100%">
+  <img alt="Tyumex Flow 3.9.18 — Торговый order-flow терминал для Windows" src="docs/media/hero-banner-ru-dark.png" width="100%">
 </picture>
 
 <br>
@@ -13,7 +13,7 @@
 <br>
 
 [![Живое демо](https://img.shields.io/badge/Живое_демо-Открыть_в_браузере-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
-[![Скачать v3.9.13](https://img.shields.io/badge/Скачать-v3.9.13_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Скачать v3.9.18](https://img.shields.io/badge/Скачать-v3.9.18_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Сайт](https://img.shields.io/badge/Сайт-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
 [![Документация](https://img.shields.io/badge/Руководство-Flow_Docs-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
@@ -44,8 +44,9 @@
 
 ## ⚡ Почему трейдеры выбирают Tyumex Flow
 
-**Tyumex Flow 3.9.13** — торговый терминал для Windows 10 и 11 (x64).
+**Tyumex Flow 3.9.18** — торговый терминал для Windows 10 и 11 (x64).
 
+- **[Оповещения на линиях](https://www.tyumextrading.pro/guide-risk.html#chap-15)** — выделите линию или луч, нажмите колокольчик и выберите направление пересечения. При переносе рисунка оповещение следует за ним.
 - **[История сделок](https://www.tyumextrading.pro/docs.html#chap-17)** — выбранный счёт сохраняется между вкладками до конца сеанса. Кнопка в строке сделки переводит график к входу и показывает все выходы, включая частичные. Повторное нажатие возвращает обычный вид.
 - **15+ бирж + до 7 терминалов MT4/MT5** — Binance Spot/Futures, Bybit, OKX, Kraken, Coinbase, Gate.io, MEXC, Finam (CME / COMEX / MOEX), Alpaca, Oanda, Polymarket и до 7 локальных счетов MetaTrader 4/5 в одном окне.
 - **Мгновенные секундные свечи (`1s`–`30s`) и кластеры** — тиковые бары, футпринт с POC, дисбалансами, аномалиями и выделением супермаксимумов (`bodySuperMaximum`).
@@ -123,16 +124,16 @@
 
 ## 📥 Скачать и проверить
 
-Скачайте актуальный установщик из [**Releases → v3.9.13**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) или с сайта [tyumextrading.pro](https://tyumextrading.pro/#download):
+Скачайте актуальный установщик из [**Releases → v3.9.18**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) или с сайта [tyumextrading.pro](https://tyumextrading.pro/#download):
 
 | Файл | Платформа | Размер | SHA-256 |
 |---|---|---|---|
-| `TyumexFlowSetup-3.9.13.exe` | Windows 10 / 11 (x64) | 140,1 МиБ | `5bbc2bbaf1be472f41c6e7849f19c9eb61d122d03b4b3f192c801461d9eaef8f` |
+| `TyumexFlowSetup-3.9.18.exe` | Windows 10 / 11 (x64) | 140,2 МиБ | `a71474c9d7e904683a83e56dc742e471fbca0c851ba4e9423199767f20815037` |
 
 Проверка контрольной суммы в PowerShell перед запуском:
 
 ```powershell
-Get-FileHash .\TyumexFlowSetup-3.9.13.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-3.9.18.exe -Algorithm SHA256
 ```
 
 ---
@@ -151,7 +152,7 @@ Get-FileHash .\TyumexFlowSetup-3.9.13.exe -Algorithm SHA256
 
 <details>
 <summary><b>Где найти подробную инструкцию?</b></summary>
-<p><a href="https://www.tyumextrading.pro/docs.html">Руководство с поиском по 19 главам</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.13/TyumexFlowGuide.pdf">PDF 3.9.13 (RU)</a></p>
+<p><a href="https://www.tyumextrading.pro/docs.html">Руководство с поиском по 19 главам</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.18/TyumexFlowGuide.pdf">PDF 3.9.18 (RU)</a></p>
 </details>
 
 ---
