@@ -4,6 +4,15 @@ All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are d
 
 ---
 
+## [v4.4.0] — 2026-12-21
+
+- Trade supported futures through Binance, Bybit, OKX and Gate. Configure paper and exchange profiles separately.
+- Compare USDT markets by turnover, average candle range, estimated maker capacity and fees.
+- Plan pending entries on the chart. The cancel control takes priority over price alerts.
+- Keep the original target and planned reward-to-risk ratio after a half exit. SL and TP estimates include the realized portion.
+- Set fees, leverage, spread and slippage in Replay. Review commissions in History.
+- [User guide (Russian)](https://www.tyumextrading.pro/guide-risk.html#chap-13) · [PDF](https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v4.4.0/TyumexFlowGuide.pdf#page=12)
+
 ## [v3.9.18] — 2026-12-20
 
 - Select a line or ray and click the bell to set a crossing alert. The alert follows the drawing when you move it.

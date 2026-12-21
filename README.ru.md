@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-ru-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-ru-light.png">
-  <img alt="Tyumex Flow 3.9.18 — Торговый order-flow терминал для Windows" src="docs/media/hero-banner-ru-dark.png" width="100%">
+  <img alt="Tyumex Flow 4.4.0 — Торговый order-flow терминал для Windows" src="docs/media/hero-banner-ru-dark.png" width="100%">
 </picture>
 
 <br>
@@ -13,7 +13,7 @@
 <br>
 
 [![Живое демо](https://img.shields.io/badge/Живое_демо-Открыть_в_браузере-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
-[![Скачать v3.9.18](https://img.shields.io/badge/Скачать-v3.9.18_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Скачать v4.4.0](https://img.shields.io/badge/Скачать-v4.4.0_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Сайт](https://img.shields.io/badge/Сайт-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
 [![Документация](https://img.shields.io/badge/Руководство-Flow_Docs-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
@@ -44,15 +44,19 @@
 
 ## ⚡ Почему трейдеры выбирают Tyumex Flow
 
-**Tyumex Flow 3.9.18** — торговый терминал для Windows 10 и 11 (x64).
+**Tyumex Flow 4.4.0** — торговый терминал для Windows 10 и 11 (x64).
 
+- **[Скринер USDT](https://www.tyumextrading.pro/guide-indicators.html#chap-12)** сравнивает оборот, ход свечи и долю комиссий на Binance, Bybit, OKX и Gate. Оценка объёма для мейкера зависит от очереди и встречных сделок.
+- **[Торговля фьючерсами](https://www.tyumextrading.pro/guide-connections.html#chap-4)** доступна через API этих четырёх бирж. Начните с тестовой сети. Проверьте права ключа, рынок, плечо и наличие защитной заявки на стороне биржи.
+- **[Линии и комиссии](https://www.tyumextrading.pro/guide-risk.html#chap-13)** помогают оценить расходы до входа. Для снятия отложенной заявки нажмите × у шкалы цены.
+- **[Сейф и выход ½](https://www.tyumextrading.pro/guide-risk.html#chap-14)** сохраняют исходную цель и плановый RR. Метки SL и TP показывают расчётный итог всей сделки с учётом закрытой части.
 - **[Оповещения на линиях](https://www.tyumextrading.pro/guide-risk.html#chap-15)** — выделите линию или луч, нажмите колокольчик и выберите направление пересечения. При переносе рисунка оповещение следует за ним.
-- **[История сделок](https://www.tyumextrading.pro/docs.html#chap-17)** — выбранный счёт сохраняется между вкладками до конца сеанса. Кнопка в строке сделки переводит график к входу и показывает все выходы, включая частичные. Повторное нажатие возвращает обычный вид.
+- **[История сделок](https://www.tyumextrading.pro/guide-journal.html#chap-17)** — выбранный счёт сохраняется между вкладками до конца сеанса. Кнопка в строке сделки переводит график к входу и показывает все выходы, включая частичные. Повторное нажатие возвращает обычный вид.
 - **15+ бирж + до 7 терминалов MT4/MT5** — Binance Spot/Futures, Bybit, OKX, Kraken, Coinbase, Gate.io, MEXC, Finam (CME / COMEX / MOEX), Alpaca, Oanda, Polymarket и до 7 локальных счетов MetaTrader 4/5 в одном окне.
 - **Мгновенные секундные свечи (`1s`–`30s`) и кластеры** — тиковые бары, футпринт с POC, дисбалансами, аномалиями и выделением супермаксимумов (`bodySuperMaximum`).
 - **Авторские индикаторы Tyumex** — **Tyumex Zone (`ZZ/zz`)**, **Кластерный объём**, **Молот** и **Импульсная свеча** со свёрнутой легендой и быстрыми настройками.
-- **Торговый модуль** — настройте подтверждение заявок, автостоп по четырём свечам и частичный выход. Линии SL и TP можно двигать на графике.
-- **[Роботы EE и стратегии](https://www.tyumextrading.pro/docs.html#chap-19)** — пять систем MT5 и три биржевых сценария. Проверяйте сигналы на истории, бумажном или демосчёте. В режиме просмотра роботы недоступны. Для реальной автоторговли нужны отдельное разрешение и привязанный партнёрский счёт MT5.
+- **Торговый модуль** — настройте подтверждение заявок, автостоп по четырём свечам и частичный выход. До входа настройте SL и TP на графике.
+- **[Роботы EE и стратегии](https://www.tyumextrading.pro/guide-ee.html#chap-19)** — пять систем MT5 и три биржевых сценария. Проверяйте сигналы на истории, бумажном или демосчёте. В режиме просмотра роботы недоступны. Для реальной автоторговли нужны отдельное разрешение и привязанный партнёрский счёт MT5.
 - **[Pine Script v5/v6](https://www.tyumextrading.pro/guide-indicators.html#chap-12)** — добавьте индикатор через «Индикаторы → + Скрипт Pine» или выберите «Стратегии → Импорт Pine» для теста на истории. Поддерживается часть функций Pine. Сделки в тестере виртуальные.
 - **Симулятор Replay и журнал сделок** — отработка сделок по истории, учёт всех операций с кривой капитала и тепловой картой сессий.
 - **До 13 дней бесплатно** — 3 дня сразу без регистрации + 5 дней за привязку кабинета + 5 дней за Telegram (`@Tyumex_bot`).
@@ -103,8 +107,9 @@
 
 | Источник | Рынки | Секундные ТФ | Кластеры и стакан | Торговля |
 |---|---|---|---|---|
-| **Binance** | Spot и USD-M Futures | `1s`–`30s` из тиков | Кластеры + DOM и хитмап | Анализ, Replay, API-ключи |
-| **Bybit / OKX / Gate / Kraken / Coinbase / MEXC** | Spot и бессрочные фьючерсы | Из тиков / агрегация | Кластеры + стакан | Анализ, Replay, API-ключи |
+| **Binance** | Spot и USD-M Futures | `1s`–`30s` из тиков | Кластеры + DOM и хитмап | Фьючерсы по API, Replay |
+| **Bybit / OKX / Gate** | Спот и фьючерсы | Из тиков / агрегация | Кластеры + стакан | Фьючерсы по API, Replay |
+| **Kraken / Coinbase / MEXC** | Spot и бессрочные фьючерсы | Из тиков / агрегация | Кластеры + стакан | Анализ, Replay, API-ключи |
 | **Finam (CME / COMEX / MOEX)** | `NQ@XCME`, `ES@XCME`, `GC@XCEC`, `6E@XCME`, MOEX | `20s` / `30s` серверные | Кластеры + уровни | Анализ, Replay, токен |
 | **MetaTrader 4 и 5** | До 7 локальных терминалов брокера | Из тиков + M1 | Уровни глубины (MT5) | Прямые заявки и риск-контроль |
 | **Alpaca / Oanda / Polymarket** | Акции США, Форекс, рынки прогнозов | M1+ | Стакан / котировки | Анализ и Replay |
@@ -124,17 +129,26 @@
 
 ## 📥 Скачать и проверить
 
-Скачайте актуальный установщик из [**Releases → v3.9.18**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) или с сайта [tyumextrading.pro](https://tyumextrading.pro/#download):
+Скачайте актуальный установщик из [**Releases → v4.4.0**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) или с сайта [tyumextrading.pro](https://tyumextrading.pro/#download):
 
 | Файл | Платформа | Размер | SHA-256 |
 |---|---|---|---|
-| `TyumexFlowSetup-3.9.18.exe` | Windows 10 / 11 (x64) | 140,2 МиБ | `a71474c9d7e904683a83e56dc742e471fbca0c851ba4e9423199767f20815037` |
+| `TyumexFlowSetup-4.4.0.exe` | Windows 10 / 11 (x64) | 157,3 МиБ | `c8897a40ce08b0f4de1397e613fce32fd75460e1ca95385c1f450ef11d58c012` |
 
 Проверка контрольной суммы в PowerShell перед запуском:
 
 ```powershell
-Get-FileHash .\TyumexFlowSetup-3.9.18.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-4.4.0.exe -Algorithm SHA256
 ```
+
+## Быстрый старт в Flow 4.4.0
+
+1. Установите Flow. В настройках графика включите торговый модуль и выберите **Бумажный счёт**.
+2. Во вкладке **Комиссия** задайте сумму за лот за полный круг или ставки мейкера и тейкера за исполнение. Для моделирования спреда, плеча и проскальзывания откройте **Replay → Настройки бэктеста**.
+3. Откройте **Линии**. Перенос стопа восстанавливает заданный RR. Для ручной цели последним переместите TP. Проверьте расходы и подтвердите вход кнопкой **Выставить**.
+4. После частичного закрытия сравните **SL итог** и **TP итог**. В истории проверьте комиссию и чистый результат. Фактическое исполнение может отличаться от расчёта.
+5. Для биржевой торговли подключите тестовую сеть в **Настройки → Брокеры и биржи**. Убедитесь, что стоп принят биржей. Локальное сопровождение зависит от подключения Flow. Резервный выход по рынку может исполниться по тарифу тейкера.
+
 
 ---
 
@@ -152,7 +166,7 @@ Get-FileHash .\TyumexFlowSetup-3.9.18.exe -Algorithm SHA256
 
 <details>
 <summary><b>Где найти подробную инструкцию?</b></summary>
-<p><a href="https://www.tyumextrading.pro/docs.html">Руководство с поиском по 19 главам</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v3.9.18/TyumexFlowGuide.pdf">PDF 3.9.18 (RU)</a></p>
+<p><a href="https://www.tyumextrading.pro/docs.html">Руководство с поиском по 19 главам</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v4.4.0/TyumexFlowGuide.pdf">PDF 4.4.0 (RU)</a></p>
 </details>
 
 ---
