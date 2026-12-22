@@ -4,6 +4,14 @@ All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are d
 
 ---
 
+## [v4.6.0] — 2026-12-22
+
+- Use the editable Tyumex Premium preset and retain confirmed opposing cluster signals after a refresh.
+- Register or connect Bybit and OKX. Check a partner account by its exchange and UID.
+- Load BTW-USDT-SWAP history from the server and review exchange fills in the journal.
+- Hide balances across accounts and Replay. Manage live EE permissions per MT5 account or exchange UID.
+- [Search the manual (RU)](https://tyumextrading.pro/docs.html) · [Download the 30-page PDF (RU)](https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v4.6.0/TyumexFlowGuide.pdf)
+
 ## [v4.4.0] — 2026-12-21
 
 - Trade supported futures through Binance, Bybit, OKX and Gate. Configure paper and exchange profiles separately.

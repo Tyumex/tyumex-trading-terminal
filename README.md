@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/media/hero-banner-light.png">
-  <img alt="Tyumex Flow 4.4.0 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
+  <img alt="Tyumex Flow 4.6.0 — Native Windows Order-Flow Trading Terminal" src="docs/media/hero-banner-dark.png" width="100%">
 </picture>
 
 <br>
@@ -13,7 +13,7 @@
 <br>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_in_Browser-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
-[![Download v4.4.0](https://img.shields.io/badge/Download-v4.4.0_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Download v4.6.0](https://img.shields.io/badge/Download-v4.6.0_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Website](https://img.shields.io/badge/Website-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
 [![Docs](https://img.shields.io/badge/Docs-Flow_Guide-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
@@ -44,20 +44,23 @@
 
 ## ⚡ Why Traders Star Tyumex Flow
 
-**Tyumex Flow 4.4.0** is a trading terminal for Windows 10 and 11 (x64).
+**Tyumex Flow 4.6.0** is a trading terminal for Windows 10 and 11 (x64).
 
-- **[USDT screener](https://www.tyumextrading.pro/guide-indicators.html#chap-12)** compares turnover, average candle range and estimated fees on Binance, Bybit, OKX and Gate. Maker capacity depends on the queue and recent trades.
-- **[Futures trading](https://www.tyumextrading.pro/guide-connections.html#chap-4)** connects to these four exchanges via API. Start on a test network. Verify key permissions, market, leverage and protective orders on the exchange.
-- **[Order lines and fees](https://www.tyumextrading.pro/guide-risk.html#chap-13)** show estimated costs before entry. Use × beside the price scale to cancel a pending order.
-- **[Half exits](https://www.tyumextrading.pro/guide-risk.html#chap-14)** keep the original target and planned reward-to-risk ratio. SL and TP labels include realized profit or loss in the projected total.
-- **[Line alerts](https://www.tyumextrading.pro/guide-risk.html#chap-15)** — select a line or ray, click the bell and choose a crossing direction. The alert follows the drawing when you move it.
-- **[Trade history](https://www.tyumextrading.pro/guide-journal.html#chap-17)** keeps your account across tabs for the session. Jump to one trade to see its entry and partial exits. Click again to restore your usual chart markers.
+- **[Russian PDF guide for 4.6.0](https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v4.6.0/TyumexFlowGuide.pdf)**. The 30-page manual covers 19 chapters with 23 interface screenshots. A [searchable edition](https://tyumextrading.pro/docs.html) is available online.
+- **[Tyumex Premium](https://tyumextrading.pro/guide-charts.html#chap-7)** applies a chart style and editable studies to the selected pane. Viewer applies the style while premium studies remain disabled.
+- **[Bybit](https://tyumextrading.pro/bybit-en.html) and [OKX](https://tyumextrading.pro/okx-en.html)**. Open Settings → Brokers and exchanges to register or connect an account. [Partner approval](https://tyumextrading.pro/flow-access-en.html) applies to each exchange UID separately.
+- **[USDT screener](https://tyumextrading.pro/guide-indicators.html#chap-12)** compares turnover, average candle range and estimated fees on Binance, Bybit, OKX and Gate. Maker capacity depends on the queue and recent trades.
+- **[Futures trading](https://tyumextrading.pro/guide-connections.html#chap-4)** connects to these four exchanges via API. Start on a test network. Verify key permissions, market, leverage and protective orders on the exchange.
+- **[Order lines and fees](https://tyumextrading.pro/guide-risk.html#chap-13)** show estimated costs before entry. Use × beside the price scale to cancel a pending order.
+- **[Half exits](https://tyumextrading.pro/guide-risk.html#chap-14)** keep the original target and planned reward-to-risk ratio. SL and TP labels include realized profit or loss in the projected total.
+- **[Line alerts](https://tyumextrading.pro/guide-risk.html#chap-15)** — select a line or ray, click the bell and choose a crossing direction. The alert follows the drawing when you move it.
+- **[Trade history](https://tyumextrading.pro/guide-journal.html#chap-17)** keeps your account across tabs for the session. Jump to one trade to see its entry and partial exits. Click again to restore your usual chart markers.
 - **15+ Exchanges + Up to 7 MT4/MT5 Terminals** — Mix Binance Spot/Futures, Bybit, OKX, Kraken, Coinbase, Gate.io, MEXC, Finam (CME / COMEX / MOEX), Alpaca, Oanda, Polymarket, and up to 7 local MetaTrader 4/5 accounts in one window.
 - **Instant Second Charts (`1s`–`30s`) & Cluster Volume** — Tick-built second candles and intra-bar footprint clusters with POC, imbalance highlights, anomaly detection, and `bodySuperMaximum` markers.
 - **Proprietary Author Indicators** — **Tyumex Zone (`ZZ/zz`)**, **Cluster Volume**, **Hammer**, and **Impulse** candles tuned for structural liquidity and session reactions.
 - **Chart trading** supports order confirmations, a four-candle auto-stop, partial exits and draggable SL and TP lines.
-- **[EE robots and strategies](https://www.tyumextrading.pro/guide-ee.html#chap-19)** — five MT5 systems and three exchange setups with historical testing, paper trading and demo execution. Robots are unavailable in Viewer mode. Live automation requires separate approval and a linked partner MT5 account.
-- **[Pine Script v5/v6](https://www.tyumextrading.pro/guide-indicators.html#chap-12)** — add an indicator from the Indicators menu or import a strategy in Strategies. Review simulated fills and drawdown at candle close. Flow supports a subset of Pine.
+- **[EE robots and strategies](https://tyumextrading.pro/guide-ee.html#chap-19)** cover five MT5 systems and three exchange setups. Signals are available in Viewer. Live automation requires separate permission for each MT5 account or exchange UID.
+- **[Pine Script v5/v6](https://tyumextrading.pro/guide-indicators.html#chap-12)** — add an indicator from the Indicators menu or import a strategy in Strategies. Review simulated fills and drawdown at candle close. Flow supports a subset of Pine.
 - **Replay Simulator & Trade Journal** — Rehearse setups bar-by-bar and log every execution with equity curve & session heatmap.
 - **Up to 13 Days Free** — 3 days out of the box without registration + 5 days for linking your web cabinet + 5 days for Telegram (`@Tyumex_bot`).
 
@@ -70,7 +73,7 @@
 </div>
 
 - **Higher & Lower Tier Zones (`ZZ` / `zz`)** — Highlights untested structural supply/demand zones with wick-gradient fills and automatic invalidation on break.
-- **[Zone strength](https://www.tyumextrading.pro/guide-indicators.html#chap-10)** — show any combination of strong (`+`), normal (no sign) and weak (`−`) zones. Set buy and sell colors independently for each group.
+- **[Zone strength](https://tyumextrading.pro/guide-indicators.html#chap-10)** — show any combination of strong (`+`), normal (no sign) and weak (`−`) zones. Set buy and sell colors independently for each group.
 - **Session & Previous-Day Liquidity** — Plots **Asia**, **Europe**, **America**, and **Pacific** session highs/lows alongside previous-day `MAX / MIN` levels.
 - **Touch alerts** only apply to visible zones. The filter leaves EE trading rules unchanged.
 
@@ -129,19 +132,19 @@ Launch the live web showcase powered by **Tyumex Flow**:
 
 ## 📥 Download &amp; Verify
 
-Download the latest Windows installer from [**Releases → v4.4.0**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
+Download the latest Windows installer from [**Releases → v4.6.0**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
 
 | File | Platform | Size | SHA-256 |
 |---|---|---|---|
-| `TyumexFlowSetup-4.4.0.exe` | Windows 10 / 11 (x64) | 157.3 MiB | `c8897a40ce08b0f4de1397e613fce32fd75460e1ca95385c1f450ef11d58c012` |
+| `TyumexFlowSetup-4.6.0.exe` | Windows 10 / 11 (x64) | 157.3 MiB | `63bc36d81a4cd47d099206a19fb7b719715cc611d6a5d543fc2043f9c69290f8` |
 
 Verify integrity in PowerShell before installing:
 
 ```powershell
-Get-FileHash .\TyumexFlowSetup-4.4.0.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-4.6.0.exe -Algorithm SHA256
 ```
 
-## Getting started with Flow 4.4.0
+## Getting started with Flow 4.6.0
 
 1. Install Flow, enable the chart trading panel and select the paper account.
 2. Under Fees, enter a round-trip amount per lot or maker and taker rates per fill. Open Replay settings to model leverage, spread and slippage.
@@ -174,7 +177,7 @@ Get-FileHash .\TyumexFlowSetup-4.4.0.exe -Algorithm SHA256
 
 <details>
 <summary><b>Where is the full documentation?</b></summary>
-<p><a href="https://www.tyumextrading.pro/docs.html">Search the 19 chapters of the user guide</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v4.4.0/TyumexFlowGuide.pdf">PDF 4.4.0 (RU)</a></p>
+<p><a href="https://tyumextrading.pro/docs.html">Search the 19 chapters of the user guide</a> · <a href="https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v4.6.0/TyumexFlowGuide.pdf">PDF 4.6.0 (RU)</a></p>
 </details>
 
 ---
