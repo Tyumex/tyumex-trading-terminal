@@ -4,6 +4,13 @@ All notable releases of **Tyumex Flow** (`Tyumex/tyumex-trading-terminal`) are d
 
 ---
 
+## [v4.17.0](https://github.com/Tyumex/tyumex-trading-terminal/releases/tag/v4.17.0) — 2027-01-01
+
+- Load historical ticks faster in the EE tester and Replay. Reuse price groups when zooming footprint charts.
+- Compare up to 18 exit plans on the same historical data in the EE exchange strategy tester.
+- Render the order book heatmap with WebGL 2 when available. Hardware acceleration can be disabled in Appearance.
+- New charts use 72% candle height for auto scaling by default. Existing preferences are preserved.
+
 ## [v4.6.0] — 2026-12-22
 
 - Use the editable Tyumex Premium preset and retain confirmed opposing cluster signals after a refresh.

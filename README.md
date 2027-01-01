@@ -13,7 +13,7 @@
 <br>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_in_Browser-E5B96A?style=for-the-badge&logo=googlechrome&logoColor=07090F)](https://www.tyumextrading.pro/showcase/)
-[![Download v4.6.0](https://img.shields.io/badge/Download-v4.6.0_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
+[![Download v4.17.0](https://img.shields.io/badge/Download-v4.17.0_Windows-2EACBC?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest)
 [![Website](https://img.shields.io/badge/Website-tyumextrading.pro-1F2937?style=for-the-badge)](https://tyumextrading.pro/)
 [![Docs](https://img.shields.io/badge/Docs-Flow_Guide-334155?style=for-the-badge)](https://tyumextrading.pro/docs.html)
 [![Telegram](https://img.shields.io/badge/Telegram-@Tyumex__bot-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Tyumex_bot)
@@ -44,7 +44,7 @@
 
 ## ⚡ Why Traders Star Tyumex Flow
 
-**Tyumex Flow 4.6.0** is a trading terminal for Windows 10 and 11 (x64).
+**Tyumex Flow 4.17.0** is a trading terminal for Windows 10 and 11 (x64).
 
 - **[Russian PDF guide for 4.6.0](https://github.com/Tyumex/tyumex-trading-terminal/releases/download/v4.6.0/TyumexFlowGuide.pdf)**. The 30-page manual covers 19 chapters with 23 interface screenshots. A [searchable edition](https://tyumextrading.pro/docs.html) is available online.
 - **[Tyumex Premium](https://tyumextrading.pro/guide-charts.html#chap-7)** applies a chart style and editable studies to the selected pane. Viewer applies the style while premium studies remain disabled.
@@ -132,16 +132,16 @@ Launch the live web showcase powered by **Tyumex Flow**:
 
 ## 📥 Download &amp; Verify
 
-Download the latest Windows installer from [**Releases → v4.6.0**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
+Download the latest Windows installer from [**Releases → v4.17.0**](https://github.com/Tyumex/tyumex-trading-terminal/releases/latest) or directly from [tyumextrading.pro](https://tyumextrading.pro/#download):
 
 | File | Platform | Size | SHA-256 |
 |---|---|---|---|
-| `TyumexFlowSetup-4.6.0.exe` | Windows 10 / 11 (x64) | 157.3 MiB | `63bc36d81a4cd47d099206a19fb7b719715cc611d6a5d543fc2043f9c69290f8` |
+| `TyumexFlowSetup-4.17.0.exe` | Windows 10 / 11 (x64) | 160.1 MiB | `94e933bed78ea3d6acb9bd0dd186caaf6db8b139d58cd7f376acbb6c369abc55` |
 
 Verify integrity in PowerShell before installing:
 
 ```powershell
-Get-FileHash .\TyumexFlowSetup-4.6.0.exe -Algorithm SHA256
+Get-FileHash .\TyumexFlowSetup-4.17.0.exe -Algorithm SHA256
 ```
 
 ## Getting started with Flow 4.6.0
